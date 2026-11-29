@@ -5857,7 +5857,7 @@
             "importo": 15.0,
             "quota_totale": 2.07,
             "ritorno_potenziale": 31.05,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "f128c19fa7af43e30dbe3c373e7bc27e",
@@ -5868,8 +5868,8 @@
                     "quota": 1.35,
                     "bookmaker": "1xBet",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "4-0"
                 },
                 {
                     "id_partita": "af3432ca724da03d38f0ff4e62045e4c",
@@ -5993,8 +5993,8 @@
                     "pronostico": "Over 1.5 Gol",
                     "quota": 1.28,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "4-0"
                 },
                 {
                     "id_partita": "3d57da6bdb20b65145bc2479ee5f2ae7",
