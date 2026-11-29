@@ -1,31 +1,13 @@
 {
-    "ultimo_aggiornamento": "28/11/2026 11:44",
+    "ultimo_aggiornamento": "29/11/2026 11:50",
     "analisi": [
-        {
-            "id_partita": "af3432ca724da03d38f0ff4e62045e4c",
-            "data": "28/11 15:00",
-            "match": "Frosinone - Parma",
-            "consiglio_algoritmo": "Vittoria Frosinone",
-            "probabilita_reale": 66.6,
-            "quota_equa": 1.5,
-            "lega": "soccer_italy_serie_a"
-        },
-        {
-            "id_partita": "f128c19fa7af43e30dbe3c373e7bc27e",
-            "data": "28/11 20:45",
-            "match": "Inter - Genoa",
-            "consiglio_algoritmo": "Vittoria Inter",
-            "probabilita_reale": 73.9,
-            "quota_equa": 1.35,
-            "lega": "soccer_italy_serie_a"
-        },
         {
             "id_partita": "dc63586a1b1d938a461d71bf5b36d982",
             "data": "29/11 15:00",
             "match": "Sassuolo - Napoli",
             "consiglio_algoritmo": "Vittoria Napoli",
-            "probabilita_reale": 57.3,
-            "quota_equa": 1.75,
+            "probabilita_reale": 54.9,
+            "quota_equa": 1.82,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -33,8 +15,8 @@
             "data": "29/11 18:00",
             "match": "Roma - Monza",
             "consiglio_algoritmo": "Vittoria Roma",
-            "probabilita_reale": 79.8,
-            "quota_equa": 1.25,
+            "probabilita_reale": 78.7,
+            "quota_equa": 1.27,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -42,8 +24,8 @@
             "data": "30/11 18:30",
             "match": "Lecce - Atalanta BC",
             "consiglio_algoritmo": "Vittoria Atalanta BC",
-            "probabilita_reale": 51.3,
-            "quota_equa": 1.95,
+            "probabilita_reale": 51.6,
+            "quota_equa": 1.94,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -51,26 +33,17 @@
             "data": "30/11 20:45",
             "match": "Cagliari - Milan",
             "consiglio_algoritmo": "Vittoria Milan",
-            "probabilita_reale": 55.4,
-            "quota_equa": 1.81,
+            "probabilita_reale": 55.6,
+            "quota_equa": 1.8,
             "lega": "soccer_italy_serie_a"
-        },
-        {
-            "id_partita": "0bc17a3c7d8153e72b94688960cc603a",
-            "data": "28/11 16:00",
-            "match": "Leeds United - Coventry City",
-            "consiglio_algoritmo": "Vittoria Leeds United",
-            "probabilita_reale": 64.5,
-            "quota_equa": 1.55,
-            "lega": "soccer_epl"
         },
         {
             "id_partita": "f45e9062c2f755b977c98d496c22697b",
             "data": "29/11 13:00",
             "match": "Everton - Liverpool",
             "consiglio_algoritmo": "Vittoria Liverpool",
-            "probabilita_reale": 54.1,
-            "quota_equa": 1.85,
+            "probabilita_reale": 55.3,
+            "quota_equa": 1.81,
             "lega": "soccer_epl"
         },
         {
@@ -78,45 +51,9 @@
             "data": "29/11 15:05",
             "match": "Brighton and Hove Albion - Newcastle United",
             "consiglio_algoritmo": "Vittoria Brighton and Hove Albion",
-            "probabilita_reale": 61.0,
-            "quota_equa": 1.64,
+            "probabilita_reale": 61.8,
+            "quota_equa": 1.62,
             "lega": "soccer_epl"
-        },
-        {
-            "id_partita": "c81520b9a9794749cfdab57f89bdeb16",
-            "data": "28/11 14:00",
-            "match": "Betis Siviglia - Rayo Vallecano",
-            "consiglio_algoritmo": "Vittoria Betis Siviglia",
-            "probabilita_reale": 59.5,
-            "quota_equa": 1.68,
-            "lega": "soccer_spain_la_liga"
-        },
-        {
-            "id_partita": "33d92dabbd2606dfe9d31058f7b20cc8",
-            "data": "28/11 16:15",
-            "match": "Málaga - Athletic Bilbao",
-            "consiglio_algoritmo": "Vittoria Athletic Bilbao",
-            "probabilita_reale": 55.2,
-            "quota_equa": 1.81,
-            "lega": "soccer_spain_la_liga"
-        },
-        {
-            "id_partita": "40236ab976955345ebd1edb72abf6b22",
-            "data": "28/11 18:30",
-            "match": "Elche CF - Atlético Madrid",
-            "consiglio_algoritmo": "Vittoria Atlético Madrid",
-            "probabilita_reale": 64.4,
-            "quota_equa": 1.55,
-            "lega": "soccer_spain_la_liga"
-        },
-        {
-            "id_partita": "c99772cba1418e72f2eded26e4afeb59",
-            "data": "28/11 21:00",
-            "match": "Real Madrid - Alavés",
-            "consiglio_algoritmo": "Vittoria Real Madrid",
-            "probabilita_reale": 83.4,
-            "quota_equa": 1.2,
-            "lega": "soccer_spain_la_liga"
         },
         {
             "id_partita": "69fc06d019491be2aa1bf69b8f8041e3",
@@ -128,84 +65,21 @@
             "lega": "soccer_spain_la_liga"
         },
         {
-            "id_partita": "3b025a029f51fbeb9580a178d0612f50",
-            "data": "28/11 15:30",
-            "match": "Hamburger SV - Bayern Monaco",
-            "consiglio_algoritmo": "Vittoria Bayern Monaco",
-            "probabilita_reale": 71.8,
-            "quota_equa": 1.39,
-            "lega": "soccer_germany_bundesliga"
-        },
-        {
-            "id_partita": "365e1a00908ab1cd5a51a53ede2b86b2",
-            "data": "28/11 15:30",
-            "match": "FSV Mainz 05 - Union Berlin",
-            "consiglio_algoritmo": "Vittoria FSV Mainz 05",
-            "probabilita_reale": 64.5,
-            "quota_equa": 1.55,
-            "lega": "soccer_germany_bundesliga"
-        },
-        {
-            "id_partita": "5d838190a8f5932d7fcfbcc26bacdd9c",
-            "data": "28/11 18:30",
-            "match": "VfB Stuttgart - Eintracht Frankfurt",
-            "consiglio_algoritmo": "Vittoria VfB Stuttgart",
-            "probabilita_reale": 52.9,
-            "quota_equa": 1.89,
-            "lega": "soccer_germany_bundesliga"
-        },
-        {
             "id_partita": "98dc79e39433bb4c59bf9753e35a5cdf",
             "data": "29/11 17:30",
             "match": "TSG Hoffenheim - Augsburg",
             "consiglio_algoritmo": "Vittoria TSG Hoffenheim",
-            "probabilita_reale": 55.5,
-            "quota_equa": 1.8,
+            "probabilita_reale": 52.7,
+            "quota_equa": 1.9,
             "lega": "soccer_germany_bundesliga"
-        },
-        {
-            "id_partita": "24b99950496c624f7124922fc1bda8bd",
-            "data": "28/11 17:15",
-            "match": "Angers - RC Lens",
-            "consiglio_algoritmo": "Vittoria RC Lens",
-            "probabilita_reale": 56.0,
-            "quota_equa": 1.79,
-            "lega": "soccer_france_ligue_one"
-        },
-        {
-            "id_partita": "12002f6f804a122db48271ff05be03c0",
-            "data": "28/11 20:45",
-            "match": "PSG - Lorient",
-            "consiglio_algoritmo": "Vittoria PSG",
-            "probabilita_reale": 79.8,
-            "quota_equa": 1.25,
-            "lega": "soccer_france_ligue_one"
-        },
-        {
-            "id_partita": "e9a1243fbfbc6f58d0e0522eb07ea9a1",
-            "data": "28/11 20:45",
-            "match": "Nice - Troyes",
-            "consiglio_algoritmo": "Vittoria Nice",
-            "probabilita_reale": 54.5,
-            "quota_equa": 1.83,
-            "lega": "soccer_france_ligue_one"
-        },
-        {
-            "id_partita": "8031222f3f3e8384a69c0ca5e1166458",
-            "data": "28/11 18:45",
-            "match": "PSV Eindhoven - Go Ahead Eagles",
-            "consiglio_algoritmo": "Vittoria PSV Eindhoven",
-            "probabilita_reale": 77.8,
-            "quota_equa": 1.28,
-            "lega": "soccer_netherlands_eredivisie"
         },
         {
             "id_partita": "523fa336e1cf685100957e5e6359fc4c",
             "data": "29/11 16:45",
             "match": "FC Zwolle - AZ Alkmaar",
             "consiglio_algoritmo": "Vittoria AZ Alkmaar",
-            "probabilita_reale": 61.3,
-            "quota_equa": 1.63,
+            "probabilita_reale": 63.1,
+            "quota_equa": 1.59,
             "lega": "soccer_netherlands_eredivisie"
         },
         {
@@ -213,35 +87,17 @@
             "data": "29/11 20:00",
             "match": "NEC Nijmegen - FC Twente Enschede",
             "consiglio_algoritmo": "Vittoria FC Twente Enschede",
-            "probabilita_reale": 52.9,
-            "quota_equa": 1.89,
+            "probabilita_reale": 52.7,
+            "quota_equa": 1.9,
             "lega": "soccer_netherlands_eredivisie"
-        },
-        {
-            "id_partita": "d583b1676d961c26794a3ccedf7edffb",
-            "data": "28/11 16:30",
-            "match": "Arouca - Rio Ave",
-            "consiglio_algoritmo": "Vittoria Arouca",
-            "probabilita_reale": 54.5,
-            "quota_equa": 1.83,
-            "lega": "soccer_portugal_primeira_liga"
-        },
-        {
-            "id_partita": "3348c02fd713356ec319779bd5edc561",
-            "data": "28/11 21:30",
-            "match": "Vitória SC - CF Estrela",
-            "consiglio_algoritmo": "Vittoria Vitória SC",
-            "probabilita_reale": 54.6,
-            "quota_equa": 1.83,
-            "lega": "soccer_portugal_primeira_liga"
         },
         {
             "id_partita": "588984eaf08b356b49055b534cef52e6",
             "data": "29/11 19:00",
             "match": "Gil Vicente - Estoril",
             "consiglio_algoritmo": "Vittoria Gil Vicente",
-            "probabilita_reale": 51.6,
-            "quota_equa": 1.94,
+            "probabilita_reale": 55.9,
+            "quota_equa": 1.79,
             "lega": "soccer_portugal_primeira_liga"
         },
         {
@@ -258,8 +114,8 @@
             "data": "30/11 21:15",
             "match": "Casa Pia - Braga",
             "consiglio_algoritmo": "Vittoria Braga",
-            "probabilita_reale": 64.3,
-            "quota_equa": 1.55,
+            "probabilita_reale": 64.2,
+            "quota_equa": 1.56,
             "lega": "soccer_portugal_primeira_liga"
         }
     ]
