@@ -5892,7 +5892,7 @@
             "importo": 12.0,
             "quota_totale": 2.8,
             "ritorno_potenziale": 33.6,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -5925,8 +5925,8 @@
                     "pronostico": "Vittoria Napoli",
                     "quota": 1.71,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "0-0"
                 }
             ]
         },
@@ -5959,7 +5959,7 @@
             "importo": 15.0,
             "quota_totale": 1.71,
             "ritorno_potenziale": 25.65,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "dc63586a1b1d938a461d71bf5b36d982",
@@ -5970,8 +5970,8 @@
                     "quota": 1.71,
                     "bookmaker": "1xBet",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "0-0"
                 }
             ]
         },
