@@ -1,108 +1,68 @@
 {
-    "ultimo_aggiornamento": "29/11/2026 11:50",
+    "ultimo_aggiornamento": "30/11/2026 13:05",
     "squadre": {
-        "Sassuolo": {
-            "prob_stimata": 21.6,
-            "ultimo_match": "29/11 15:00"
-        },
-        "Napoli": {
-            "prob_stimata": 54.9,
-            "ultimo_match": "29/11 15:00"
-        },
-        "Roma": {
-            "prob_stimata": 78.7,
-            "ultimo_match": "29/11 18:00"
-        },
-        "Monza": {
-            "prob_stimata": 8.2,
-            "ultimo_match": "29/11 18:00"
-        },
-        "Lecce": {
-            "prob_stimata": 23.8,
-            "ultimo_match": "30/11 18:30"
-        },
-        "Atalanta BC": {
-            "prob_stimata": 51.6,
-            "ultimo_match": "30/11 18:30"
-        },
         "Cagliari": {
-            "prob_stimata": 19.5,
+            "prob_stimata": 20.9,
             "ultimo_match": "30/11 20:45"
         },
         "Milan": {
-            "prob_stimata": 55.6,
+            "prob_stimata": 53.5,
             "ultimo_match": "30/11 20:45"
         },
-        "Everton": {
-            "prob_stimata": 20.6,
-            "ultimo_match": "29/11 13:00"
+        "Chelsea": {
+            "prob_stimata": 60.0,
+            "ultimo_match": "02/12 20:30"
+        },
+        "Crystal Palace": {
+            "prob_stimata": 18.9,
+            "ultimo_match": "02/12 20:30"
+        },
+        "Manchester City": {
+            "prob_stimata": 57.8,
+            "ultimo_match": "02/12 20:30"
+        },
+        "Leeds United": {
+            "prob_stimata": 19.7,
+            "ultimo_match": "02/12 20:30"
         },
         "Liverpool": {
-            "prob_stimata": 55.3,
-            "ultimo_match": "29/11 13:00"
+            "prob_stimata": 72.5,
+            "ultimo_match": "02/12 20:30"
         },
-        "Brighton and Hove Albion": {
-            "prob_stimata": 61.8,
-            "ultimo_match": "29/11 15:05"
+        "Sunderland": {
+            "prob_stimata": 10.5,
+            "ultimo_match": "02/12 20:30"
         },
-        "Newcastle United": {
-            "prob_stimata": 16.9,
-            "ultimo_match": "29/11 15:05"
+        "Real Sociedad": {
+            "prob_stimata": 16.4,
+            "ultimo_match": "02/12 19:00"
         },
-        "Deportivo La Coruña": {
-            "prob_stimata": 9.0,
-            "ultimo_match": "29/11 16:15"
+        "Real Madrid": {
+            "prob_stimata": 65.0,
+            "ultimo_match": "02/12 19:00"
         },
         "Barcelona": {
-            "prob_stimata": 77.6,
-            "ultimo_match": "29/11 16:15"
+            "prob_stimata": 67.9,
+            "ultimo_match": "02/12 21:30"
         },
-        "TSG Hoffenheim": {
-            "prob_stimata": 52.7,
-            "ultimo_match": "29/11 17:30"
-        },
-        "Augsburg": {
-            "prob_stimata": 25.9,
-            "ultimo_match": "29/11 17:30"
-        },
-        "FC Zwolle": {
-            "prob_stimata": 16.6,
-            "ultimo_match": "29/11 16:45"
-        },
-        "AZ Alkmaar": {
-            "prob_stimata": 63.1,
-            "ultimo_match": "29/11 16:45"
-        },
-        "NEC Nijmegen": {
-            "prob_stimata": 24.4,
-            "ultimo_match": "29/11 20:00"
-        },
-        "FC Twente Enschede": {
-            "prob_stimata": 52.7,
-            "ultimo_match": "29/11 20:00"
-        },
-        "Gil Vicente": {
-            "prob_stimata": 55.9,
-            "ultimo_match": "29/11 19:00"
-        },
-        "Estoril": {
-            "prob_stimata": 19.6,
-            "ultimo_match": "29/11 19:00"
+        "Atlético Madrid": {
+            "prob_stimata": 15.1,
+            "ultimo_match": "02/12 21:30"
         },
         "Benfica": {
-            "prob_stimata": 80.1,
+            "prob_stimata": 80.6,
             "ultimo_match": "30/11 21:15"
         },
         "Famalicão": {
-            "prob_stimata": 6.9,
+            "prob_stimata": 6.7,
             "ultimo_match": "30/11 21:15"
         },
         "Casa Pia": {
-            "prob_stimata": 13.8,
+            "prob_stimata": 13.5,
             "ultimo_match": "30/11 21:15"
         },
         "Braga": {
-            "prob_stimata": 64.2,
+            "prob_stimata": 64.6,
             "ultimo_match": "30/11 21:15"
         }
     }

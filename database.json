@@ -6098,6 +6098,74 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "c3d456bb",
+            "modello": "omega",
+            "data_creazione": "30/11/2026",
+            "importo": 15.0,
+            "quota_totale": 1.52,
+            "ritorno_potenziale": 22.8,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "61b7d270b965f9804d2d2ed500f41214",
+                    "data": "30/11 21:15",
+                    "squadra_casa": "Casa Pia",
+                    "squadra_trasferta": "Braga",
+                    "pronostico": "Vittoria Braga",
+                    "quota": 1.52,
+                    "bookmaker": "Smarkets",
+                    "lega": "soccer_portugal_primeira_liga",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "7849c4fc",
+            "modello": "alpha",
+            "data_creazione": "30/11/2026",
+            "importo": 12.0,
+            "quota_totale": 1.28,
+            "ritorno_potenziale": 15.36,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "f1d2a6064d1452074570bbc656d36a20",
+                    "data": "30/11 18:30",
+                    "squadra_casa": "Lecce",
+                    "squadra_trasferta": "Atalanta",
+                    "pronostico": "Over 1.5 Gol",
+                    "quota": 1.28,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "d403d326",
+            "modello": "beta",
+            "data_creazione": "30/11/2026",
+            "importo": 12.0,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 18.96,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "f1d2a6064d1452074570bbc656d36a20",
+                    "data": "30/11 18:30",
+                    "squadra_casa": "Lecce",
+                    "squadra_trasferta": "Atalanta",
+                    "pronostico": "Over 8.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }

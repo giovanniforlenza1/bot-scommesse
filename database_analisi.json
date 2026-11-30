@@ -1,112 +1,67 @@
 {
-    "ultimo_aggiornamento": "29/11/2026 11:50",
+    "ultimo_aggiornamento": "30/11/2026 13:05",
     "analisi": [
-        {
-            "id_partita": "dc63586a1b1d938a461d71bf5b36d982",
-            "data": "29/11 15:00",
-            "match": "Sassuolo - Napoli",
-            "consiglio_algoritmo": "Vittoria Napoli",
-            "probabilita_reale": 54.9,
-            "quota_equa": 1.82,
-            "lega": "soccer_italy_serie_a"
-        },
-        {
-            "id_partita": "c979bd4559d2d81a8e2fe8f2d4aec376",
-            "data": "29/11 18:00",
-            "match": "Roma - Monza",
-            "consiglio_algoritmo": "Vittoria Roma",
-            "probabilita_reale": 78.7,
-            "quota_equa": 1.27,
-            "lega": "soccer_italy_serie_a"
-        },
-        {
-            "id_partita": "f1d2a6064d1452074570bbc656d36a20",
-            "data": "30/11 18:30",
-            "match": "Lecce - Atalanta BC",
-            "consiglio_algoritmo": "Vittoria Atalanta BC",
-            "probabilita_reale": 51.6,
-            "quota_equa": 1.94,
-            "lega": "soccer_italy_serie_a"
-        },
         {
             "id_partita": "3d57da6bdb20b65145bc2479ee5f2ae7",
             "data": "30/11 20:45",
             "match": "Cagliari - Milan",
             "consiglio_algoritmo": "Vittoria Milan",
-            "probabilita_reale": 55.6,
-            "quota_equa": 1.8,
+            "probabilita_reale": 53.5,
+            "quota_equa": 1.87,
             "lega": "soccer_italy_serie_a"
         },
         {
-            "id_partita": "f45e9062c2f755b977c98d496c22697b",
-            "data": "29/11 13:00",
-            "match": "Everton - Liverpool",
+            "id_partita": "836ad618789e171f7357649ce8e62b49",
+            "data": "02/12 20:30",
+            "match": "Chelsea - Crystal Palace",
+            "consiglio_algoritmo": "Vittoria Chelsea",
+            "probabilita_reale": 60.0,
+            "quota_equa": 1.67,
+            "lega": "soccer_epl"
+        },
+        {
+            "id_partita": "10abd18165c999264777913e42c9f96c",
+            "data": "02/12 20:30",
+            "match": "Manchester City - Leeds United",
+            "consiglio_algoritmo": "Vittoria Manchester City",
+            "probabilita_reale": 57.8,
+            "quota_equa": 1.73,
+            "lega": "soccer_epl"
+        },
+        {
+            "id_partita": "9629fcc970336d106d144eaa25cec853",
+            "data": "02/12 20:30",
+            "match": "Liverpool - Sunderland",
             "consiglio_algoritmo": "Vittoria Liverpool",
-            "probabilita_reale": 55.3,
-            "quota_equa": 1.81,
+            "probabilita_reale": 72.5,
+            "quota_equa": 1.38,
             "lega": "soccer_epl"
         },
         {
-            "id_partita": "e9c2b74ecaafd494e3b2d8521b52216a",
-            "data": "29/11 15:05",
-            "match": "Brighton and Hove Albion - Newcastle United",
-            "consiglio_algoritmo": "Vittoria Brighton and Hove Albion",
-            "probabilita_reale": 61.8,
-            "quota_equa": 1.62,
-            "lega": "soccer_epl"
-        },
-        {
-            "id_partita": "69fc06d019491be2aa1bf69b8f8041e3",
-            "data": "29/11 16:15",
-            "match": "Deportivo La Coruña - Barcelona",
-            "consiglio_algoritmo": "Vittoria Barcelona",
-            "probabilita_reale": 77.6,
-            "quota_equa": 1.29,
+            "id_partita": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+            "data": "02/12 19:00",
+            "match": "Real Sociedad - Real Madrid",
+            "consiglio_algoritmo": "Vittoria Real Madrid",
+            "probabilita_reale": 65.0,
+            "quota_equa": 1.54,
             "lega": "soccer_spain_la_liga"
         },
         {
-            "id_partita": "98dc79e39433bb4c59bf9753e35a5cdf",
-            "data": "29/11 17:30",
-            "match": "TSG Hoffenheim - Augsburg",
-            "consiglio_algoritmo": "Vittoria TSG Hoffenheim",
-            "probabilita_reale": 52.7,
-            "quota_equa": 1.9,
-            "lega": "soccer_germany_bundesliga"
-        },
-        {
-            "id_partita": "523fa336e1cf685100957e5e6359fc4c",
-            "data": "29/11 16:45",
-            "match": "FC Zwolle - AZ Alkmaar",
-            "consiglio_algoritmo": "Vittoria AZ Alkmaar",
-            "probabilita_reale": 63.1,
-            "quota_equa": 1.59,
-            "lega": "soccer_netherlands_eredivisie"
-        },
-        {
-            "id_partita": "8b09095f4f6b0fe4d90d591fa38daa61",
-            "data": "29/11 20:00",
-            "match": "NEC Nijmegen - FC Twente Enschede",
-            "consiglio_algoritmo": "Vittoria FC Twente Enschede",
-            "probabilita_reale": 52.7,
-            "quota_equa": 1.9,
-            "lega": "soccer_netherlands_eredivisie"
-        },
-        {
-            "id_partita": "588984eaf08b356b49055b534cef52e6",
-            "data": "29/11 19:00",
-            "match": "Gil Vicente - Estoril",
-            "consiglio_algoritmo": "Vittoria Gil Vicente",
-            "probabilita_reale": 55.9,
-            "quota_equa": 1.79,
-            "lega": "soccer_portugal_primeira_liga"
+            "id_partita": "b8a455b28ca30fd95640228161c7c5c5",
+            "data": "02/12 21:30",
+            "match": "Barcelona - Atlético Madrid",
+            "consiglio_algoritmo": "Vittoria Barcelona",
+            "probabilita_reale": 67.9,
+            "quota_equa": 1.47,
+            "lega": "soccer_spain_la_liga"
         },
         {
             "id_partita": "cbe76870424e24c03bf811910914148f",
             "data": "30/11 21:15",
             "match": "Benfica - Famalicão",
             "consiglio_algoritmo": "Vittoria Benfica",
-            "probabilita_reale": 80.1,
-            "quota_equa": 1.25,
+            "probabilita_reale": 80.6,
+            "quota_equa": 1.24,
             "lega": "soccer_portugal_primeira_liga"
         },
         {
@@ -114,8 +69,8 @@
             "data": "30/11 21:15",
             "match": "Casa Pia - Braga",
             "consiglio_algoritmo": "Vittoria Braga",
-            "probabilita_reale": 64.2,
-            "quota_equa": 1.56,
+            "probabilita_reale": 64.6,
+            "quota_equa": 1.55,
             "lega": "soccer_portugal_primeira_liga"
         }
     ]
