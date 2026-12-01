@@ -5982,7 +5982,7 @@
             "importo": 12.0,
             "quota_totale": 2.27,
             "ritorno_potenziale": 27.24,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -6004,8 +6004,8 @@
                     "pronostico": "Vittoria Milan",
                     "quota": 1.77,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "0-1"
                 }
             ]
         },
@@ -6038,7 +6038,7 @@
             "importo": 15.0,
             "quota_totale": 1.77,
             "ritorno_potenziale": 26.55,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "3d57da6bdb20b65145bc2479ee5f2ae7",
@@ -6049,8 +6049,8 @@
                     "quota": 1.77,
                     "bookmaker": "1xBet",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "0-1"
                 }
             ]
         },
@@ -6084,7 +6084,7 @@
             "importo": 12.0,
             "quota_totale": 1.57,
             "ritorno_potenziale": 18.84,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "3d57da6bdb20b65145bc2479ee5f2ae7",
@@ -6094,8 +6094,8 @@
                     "pronostico": "Under 10.5 Calci d'Angolo",
                     "quota": 1.57,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "9 Angoli"
                 }
             ]
         },
@@ -6106,7 +6106,7 @@
             "importo": 15.0,
             "quota_totale": 1.52,
             "ritorno_potenziale": 22.8,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "61b7d270b965f9804d2d2ed500f41214",
@@ -6117,8 +6117,8 @@
                     "quota": 1.52,
                     "bookmaker": "Smarkets",
                     "lega": "soccer_portugal_primeira_liga",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "1-1"
                 }
             ]
         },
@@ -6129,7 +6129,7 @@
             "importo": 12.0,
             "quota_totale": 1.28,
             "ritorno_potenziale": 15.36,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -6140,8 +6140,8 @@
                     "pronostico": "Over 1.5 Gol",
                     "quota": 1.28,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "1-2"
                 }
             ]
         },
@@ -6152,7 +6152,7 @@
             "importo": 12.0,
             "quota_totale": 1.58,
             "ritorno_potenziale": 18.96,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "f1d2a6064d1452074570bbc656d36a20",
@@ -6162,8 +6162,8 @@
                     "pronostico": "Over 8.5 Calci d'Angolo",
                     "quota": 1.58,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "12 Angoli"
                 }
             ]
         }
