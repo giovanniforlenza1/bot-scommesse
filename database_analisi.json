@@ -1,13 +1,13 @@
 {
-    "ultimo_aggiornamento": "30/11/2026 13:05",
+    "ultimo_aggiornamento": "01/12/2026 20:46",
     "analisi": [
         {
-            "id_partita": "3d57da6bdb20b65145bc2479ee5f2ae7",
-            "data": "30/11 20:45",
-            "match": "Cagliari - Milan",
-            "consiglio_algoritmo": "Vittoria Milan",
-            "probabilita_reale": 53.5,
-            "quota_equa": 1.87,
+            "id_partita": "7a3763ed676aa657abff78f841bb851c",
+            "data": "04/12 20:45",
+            "match": "Bologna - Roma",
+            "consiglio_algoritmo": "Vittoria Roma",
+            "probabilita_reale": 56.2,
+            "quota_equa": 1.78,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -15,8 +15,8 @@
             "data": "02/12 20:30",
             "match": "Chelsea - Crystal Palace",
             "consiglio_algoritmo": "Vittoria Chelsea",
-            "probabilita_reale": 60.0,
-            "quota_equa": 1.67,
+            "probabilita_reale": 60.6,
+            "quota_equa": 1.65,
             "lega": "soccer_epl"
         },
         {
@@ -24,7 +24,7 @@
             "data": "02/12 20:30",
             "match": "Manchester City - Leeds United",
             "consiglio_algoritmo": "Vittoria Manchester City",
-            "probabilita_reale": 57.8,
+            "probabilita_reale": 57.9,
             "quota_equa": 1.73,
             "lega": "soccer_epl"
         },
@@ -33,8 +33,17 @@
             "data": "02/12 20:30",
             "match": "Liverpool - Sunderland",
             "consiglio_algoritmo": "Vittoria Liverpool",
-            "probabilita_reale": 72.5,
-            "quota_equa": 1.38,
+            "probabilita_reale": 73.4,
+            "quota_equa": 1.36,
+            "lega": "soccer_epl"
+        },
+        {
+            "id_partita": "0c1ccc010b185ada698661a21316696c",
+            "data": "03/12 21:00",
+            "match": "Tottenham Hotspur - Fulham",
+            "consiglio_algoritmo": "Vittoria Tottenham Hotspur",
+            "probabilita_reale": 54.3,
+            "quota_equa": 1.84,
             "lega": "soccer_epl"
         },
         {
@@ -42,8 +51,8 @@
             "data": "02/12 19:00",
             "match": "Real Sociedad - Real Madrid",
             "consiglio_algoritmo": "Vittoria Real Madrid",
-            "probabilita_reale": 65.0,
-            "quota_equa": 1.54,
+            "probabilita_reale": 67.3,
+            "quota_equa": 1.49,
             "lega": "soccer_spain_la_liga"
         },
         {
@@ -51,27 +60,27 @@
             "data": "02/12 21:30",
             "match": "Barcelona - Atlético Madrid",
             "consiglio_algoritmo": "Vittoria Barcelona",
-            "probabilita_reale": 67.9,
+            "probabilita_reale": 68.0,
             "quota_equa": 1.47,
             "lega": "soccer_spain_la_liga"
         },
         {
-            "id_partita": "cbe76870424e24c03bf811910914148f",
-            "data": "30/11 21:15",
-            "match": "Benfica - Famalicão",
-            "consiglio_algoritmo": "Vittoria Benfica",
-            "probabilita_reale": 80.6,
-            "quota_equa": 1.24,
-            "lega": "soccer_portugal_primeira_liga"
+            "id_partita": "4535d59d6670cc8342d5e6b40ce76fb4",
+            "data": "04/12 20:30",
+            "match": "Bayern Monaco - SC Paderborn",
+            "consiglio_algoritmo": "Vittoria Bayern Monaco",
+            "probabilita_reale": 79.3,
+            "quota_equa": 1.26,
+            "lega": "soccer_germany_bundesliga"
         },
         {
-            "id_partita": "61b7d270b965f9804d2d2ed500f41214",
-            "data": "30/11 21:15",
-            "match": "Casa Pia - Braga",
-            "consiglio_algoritmo": "Vittoria Braga",
-            "probabilita_reale": 64.6,
-            "quota_equa": 1.55,
-            "lega": "soccer_portugal_primeira_liga"
+            "id_partita": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+            "data": "04/12 20:45",
+            "match": "Toulouse - PSG",
+            "consiglio_algoritmo": "Vittoria PSG",
+            "probabilita_reale": 64.3,
+            "quota_equa": 1.56,
+            "lega": "soccer_france_ligue_one"
         }
     ]
 }

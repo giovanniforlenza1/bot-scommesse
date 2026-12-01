@@ -1,69 +1,77 @@
 {
-    "ultimo_aggiornamento": "30/11/2026 13:05",
+    "ultimo_aggiornamento": "01/12/2026 20:46",
     "squadre": {
-        "Cagliari": {
-            "prob_stimata": 20.9,
-            "ultimo_match": "30/11 20:45"
+        "Bologna": {
+            "prob_stimata": 20.3,
+            "ultimo_match": "04/12 20:45"
         },
-        "Milan": {
-            "prob_stimata": 53.5,
-            "ultimo_match": "30/11 20:45"
+        "Roma": {
+            "prob_stimata": 56.2,
+            "ultimo_match": "04/12 20:45"
         },
         "Chelsea": {
-            "prob_stimata": 60.0,
+            "prob_stimata": 60.6,
             "ultimo_match": "02/12 20:30"
         },
         "Crystal Palace": {
-            "prob_stimata": 18.9,
+            "prob_stimata": 18.4,
             "ultimo_match": "02/12 20:30"
         },
         "Manchester City": {
-            "prob_stimata": 57.8,
+            "prob_stimata": 57.9,
             "ultimo_match": "02/12 20:30"
         },
         "Leeds United": {
-            "prob_stimata": 19.7,
+            "prob_stimata": 19.5,
             "ultimo_match": "02/12 20:30"
         },
         "Liverpool": {
-            "prob_stimata": 72.5,
+            "prob_stimata": 73.4,
             "ultimo_match": "02/12 20:30"
         },
         "Sunderland": {
-            "prob_stimata": 10.5,
+            "prob_stimata": 9.8,
             "ultimo_match": "02/12 20:30"
         },
+        "Tottenham Hotspur": {
+            "prob_stimata": 54.3,
+            "ultimo_match": "03/12 21:00"
+        },
+        "Fulham": {
+            "prob_stimata": 20.7,
+            "ultimo_match": "03/12 21:00"
+        },
         "Real Sociedad": {
-            "prob_stimata": 16.4,
+            "prob_stimata": 15.2,
             "ultimo_match": "02/12 19:00"
         },
         "Real Madrid": {
-            "prob_stimata": 65.0,
+            "prob_stimata": 67.3,
             "ultimo_match": "02/12 19:00"
         },
         "Barcelona": {
-            "prob_stimata": 67.9,
+            "prob_stimata": 68.0,
             "ultimo_match": "02/12 21:30"
         },
         "Atlético Madrid": {
-            "prob_stimata": 15.1,
+            "prob_stimata": 14.9,
             "ultimo_match": "02/12 21:30"
         },
-        "Benfica": {
-            "prob_stimata": 80.6,
-            "ultimo_match": "30/11 21:15"
+        "Bayern Monaco": {
+            "prob_stimata": 79.3,
+            "ultimo_match": "04/12 20:30"
         },
-        "Famalicão": {
-            "prob_stimata": 6.7,
-            "ultimo_match": "30/11 21:15"
+        "SC Paderborn": {
+            "prob_stimata": 8.9,
+            "ultimo_match": "04/12 20:30"
         },
-        "Casa Pia": {
-            "prob_stimata": 13.5,
-            "ultimo_match": "30/11 21:15"
+        "Toulouse": {
+            "prob_stimata": 16.3,
+            "ultimo_match": "04/12 20:45"
         },
-        "Braga": {
-            "prob_stimata": 64.6,
-            "ultimo_match": "30/11 21:15"
+        "PSG": {
+            "prob_stimata": 64.3,
+            "ultimo_match": "04/12 20:45"
         }
     }
 }
