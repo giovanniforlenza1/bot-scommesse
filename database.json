@@ -6246,6 +6246,96 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "13cb828e",
+            "modello": "omega",
+            "data_creazione": "03/12/2026",
+            "importo": 15.0,
+            "quota_totale": 1.78,
+            "ritorno_potenziale": 26.7,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "7a3763ed676aa657abff78f841bb851c",
+                    "data": "04/12 20:45",
+                    "squadra_casa": "Bologna",
+                    "squadra_trasferta": "Roma",
+                    "pronostico": "Vittoria Roma",
+                    "quota": 1.78,
+                    "bookmaker": "1xBet",
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "0d958c93",
+            "modello": "alpha",
+            "data_creazione": "03/12/2026",
+            "importo": 12.0,
+            "quota_totale": 2.59,
+            "ritorno_potenziale": 31.08,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "11e1b8546651036ec5c70eb8e91bb622",
+                    "data": "05/12 18:00",
+                    "squadra_casa": "Frosinone",
+                    "squadra_trasferta": "Inter",
+                    "pronostico": "Over 1.5 Gol",
+                    "quota": 1.28,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "a57d8cacc423d2a63545b240790dcdba",
+                    "data": "05/12 15:00",
+                    "squadra_casa": "Monza",
+                    "squadra_trasferta": "Como",
+                    "pronostico": "Vittoria Como",
+                    "quota": 1.49,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "7d32e6e9bbd769e7d505467971c4d7ca",
+                    "data": "05/12 20:45",
+                    "squadra_casa": "Napoli",
+                    "squadra_trasferta": "Lecce",
+                    "pronostico": "Vittoria Napoli",
+                    "quota": 1.36,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "ebaa614b",
+            "modello": "beta",
+            "data_creazione": "03/12/2026",
+            "importo": 12.0,
+            "quota_totale": 1.8,
+            "ritorno_potenziale": 21.6,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "7d32e6e9bbd769e7d505467971c4d7ca",
+                    "data": "05/12 20:45",
+                    "squadra_casa": "Napoli",
+                    "squadra_trasferta": "Lecce",
+                    "pronostico": "Over 9.5 Calci d'Angolo",
+                    "quota": 1.8,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
