@@ -6174,7 +6174,7 @@
             "importo": 15.0,
             "quota_totale": 1.94,
             "ritorno_potenziale": 29.1,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "9629fcc970336d106d144eaa25cec853",
@@ -6185,8 +6185,8 @@
                     "quota": 1.33,
                     "bookmaker": "Smarkets",
                     "lega": "soccer_epl",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "2-1"
                 },
                 {
                     "id_partita": "b8a455b28ca30fd95640228161c7c5c5",
@@ -6197,8 +6197,8 @@
                     "quota": 1.46,
                     "bookmaker": "1xBet",
                     "lega": "soccer_spain_la_liga",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "2-1"
                 }
             ]
         },
