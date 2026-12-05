@@ -1,236 +1,220 @@
 {
-    "ultimo_aggiornamento": "04/12/2026 04:28",
+    "ultimo_aggiornamento": "05/12/2026 12:02",
     "squadre": {
-        "Bologna": {
-            "prob_stimata": 20.2,
-            "ultimo_match": "04/12 20:45"
-        },
-        "Roma": {
-            "prob_stimata": 55.9,
-            "ultimo_match": "04/12 20:45"
-        },
         "Monza": {
-            "prob_stimata": 13.3,
+            "prob_stimata": 14.3,
             "ultimo_match": "05/12 15:00"
         },
         "Como": {
-            "prob_stimata": 67.0,
+            "prob_stimata": 65.7,
             "ultimo_match": "05/12 15:00"
         },
         "Frosinone": {
-            "prob_stimata": 18.0,
+            "prob_stimata": 17.7,
             "ultimo_match": "05/12 18:00"
         },
         "Inter": {
-            "prob_stimata": 63.9,
+            "prob_stimata": 63.7,
             "ultimo_match": "05/12 18:00"
         },
         "Napoli": {
-            "prob_stimata": 71.5,
+            "prob_stimata": 71.1,
             "ultimo_match": "05/12 20:45"
         },
         "Lecce": {
-            "prob_stimata": 10.9,
+            "prob_stimata": 11.6,
             "ultimo_match": "05/12 20:45"
         },
         "Juventus": {
-            "prob_stimata": 66.5,
+            "prob_stimata": 66.4,
             "ultimo_match": "06/12 18:00"
         },
         "Udinese": {
-            "prob_stimata": 12.9,
+            "prob_stimata": 13.0,
             "ultimo_match": "06/12 18:00"
         },
         "Milan": {
-            "prob_stimata": 78.3,
+            "prob_stimata": 78.0,
             "ultimo_match": "06/12 20:45"
         },
         "Parma": {
-            "prob_stimata": 7.4,
+            "prob_stimata": 7.5,
             "ultimo_match": "06/12 20:45"
         },
+        "Fiorentina": {
+            "prob_stimata": 57.1,
+            "ultimo_match": "07/12 20:45"
+        },
+        "Cagliari": {
+            "prob_stimata": 19.1,
+            "ultimo_match": "07/12 20:45"
+        },
         "Aston Villa": {
-            "prob_stimata": 56.9,
+            "prob_stimata": 57.2,
             "ultimo_match": "05/12 16:00"
         },
         "Crystal Palace": {
-            "prob_stimata": 20.3,
+            "prob_stimata": 19.4,
             "ultimo_match": "05/12 16:00"
         },
         "Bournemouth": {
-            "prob_stimata": 68.6,
+            "prob_stimata": 69.6,
             "ultimo_match": "05/12 16:00"
         },
         "Hull City": {
-            "prob_stimata": 12.5,
+            "prob_stimata": 11.5,
             "ultimo_match": "05/12 16:00"
         },
         "Manchester United": {
-            "prob_stimata": 62.4,
+            "prob_stimata": 60.8,
             "ultimo_match": "05/12 16:00"
         },
         "Coventry City": {
-            "prob_stimata": 17.3,
+            "prob_stimata": 18.2,
             "ultimo_match": "05/12 16:00"
         },
         "Leeds United": {
-            "prob_stimata": 65.2,
+            "prob_stimata": 66.5,
             "ultimo_match": "05/12 16:00"
         },
         "Ipswich Town": {
-            "prob_stimata": 14.2,
+            "prob_stimata": 13.3,
             "ultimo_match": "05/12 16:00"
         },
         "Newcastle United": {
-            "prob_stimata": 53.2,
+            "prob_stimata": 53.1,
             "ultimo_match": "06/12 15:00"
         },
         "Sunderland": {
-            "prob_stimata": 21.5,
+            "prob_stimata": 21.4,
             "ultimo_match": "06/12 15:00"
         },
         "Rayo Vallecano": {
-            "prob_stimata": 53.2,
+            "prob_stimata": 53.4,
             "ultimo_match": "05/12 16:15"
         },
         "Levante": {
-            "prob_stimata": 22.1,
+            "prob_stimata": 22.2,
             "ultimo_match": "05/12 16:15"
         },
-        "Villarreal": {
-            "prob_stimata": 54.1,
-            "ultimo_match": "05/12 18:30"
-        },
-        "Real Sociedad": {
-            "prob_stimata": 23.9,
-            "ultimo_match": "05/12 18:30"
-        },
         "Barcelona": {
-            "prob_stimata": 82.2,
+            "prob_stimata": 80.6,
             "ultimo_match": "05/12 21:00"
         },
         "Celta Vigo": {
-            "prob_stimata": 7.0,
+            "prob_stimata": 7.2,
             "ultimo_match": "05/12 21:00"
         },
         "Athletic Bilbao": {
-            "prob_stimata": 18.9,
+            "prob_stimata": 18.1,
             "ultimo_match": "06/12 16:15"
         },
         "Real Madrid": {
-            "prob_stimata": 60.2,
+            "prob_stimata": 61.5,
             "ultimo_match": "06/12 16:15"
         },
         "Atlético Madrid": {
-            "prob_stimata": 58.3,
+            "prob_stimata": 59.4,
             "ultimo_match": "06/12 21:00"
         },
         "Betis Siviglia": {
-            "prob_stimata": 19.9,
+            "prob_stimata": 19.3,
             "ultimo_match": "06/12 21:00"
         },
-        "Bayern Monaco": {
-            "prob_stimata": 83.2,
-            "ultimo_match": "04/12 20:30"
+        "Sevilla": {
+            "prob_stimata": 66.0,
+            "ultimo_match": "07/12 21:00"
         },
-        "SC Paderborn": {
-            "prob_stimata": 6.5,
-            "ultimo_match": "04/12 20:30"
+        "Málaga": {
+            "prob_stimata": 13.4,
+            "ultimo_match": "07/12 21:00"
         },
         "Bayer Leverkusen": {
-            "prob_stimata": 74.1,
+            "prob_stimata": 72.3,
             "ultimo_match": "05/12 15:30"
         },
         "Borussia Monchengladbach": {
-            "prob_stimata": 11.0,
+            "prob_stimata": 11.8,
             "ultimo_match": "05/12 15:30"
         },
         "RB Leipzig": {
-            "prob_stimata": 62.3,
+            "prob_stimata": 61.5,
             "ultimo_match": "05/12 15:30"
         },
         "FSV Mainz 05": {
-            "prob_stimata": 18.2,
+            "prob_stimata": 18.3,
             "ultimo_match": "05/12 15:30"
         },
         "SC Freiburg": {
-            "prob_stimata": 51.3,
+            "prob_stimata": 52.3,
             "ultimo_match": "05/12 15:30"
         },
         "TSG Hoffenheim": {
-            "prob_stimata": 25.0,
+            "prob_stimata": 23.9,
             "ultimo_match": "05/12 15:30"
         },
         "FC Schalke 04": {
-            "prob_stimata": 19.5,
+            "prob_stimata": 19.2,
             "ultimo_match": "06/12 15:30"
         },
         "Borussia Dortmund": {
-            "prob_stimata": 58.1,
+            "prob_stimata": 58.3,
             "ultimo_match": "06/12 15:30"
         },
         "Elversberg": {
-            "prob_stimata": 26.5,
+            "prob_stimata": 26.7,
             "ultimo_match": "06/12 17:30"
         },
         "VfB Stuttgart": {
-            "prob_stimata": 51.3,
+            "prob_stimata": 51.2,
             "ultimo_match": "06/12 17:30"
         },
-        "Toulouse": {
-            "prob_stimata": 15.4,
-            "ultimo_match": "04/12 20:45"
-        },
-        "PSG": {
-            "prob_stimata": 65.7,
-            "ultimo_match": "04/12 20:45"
-        },
         "Lille": {
-            "prob_stimata": 64.1,
+            "prob_stimata": 67.4,
             "ultimo_match": "05/12 17:15"
         },
         "Auxerre": {
-            "prob_stimata": 14.4,
+            "prob_stimata": 12.3,
             "ultimo_match": "05/12 17:15"
         },
         "AS Monaco": {
-            "prob_stimata": 75.0,
+            "prob_stimata": 75.5,
             "ultimo_match": "05/12 20:45"
         },
         "Angers": {
-            "prob_stimata": 9.2,
+            "prob_stimata": 8.7,
             "ultimo_match": "05/12 20:45"
         },
         "RC Lens": {
-            "prob_stimata": 71.0,
+            "prob_stimata": 71.2,
             "ultimo_match": "05/12 20:45"
         },
         "Le Havre": {
-            "prob_stimata": 11.7,
+            "prob_stimata": 11.5,
             "ultimo_match": "05/12 20:45"
         },
         "Paris": {
-            "prob_stimata": 65.4,
+            "prob_stimata": 65.7,
             "ultimo_match": "05/12 20:45"
         },
         "Le Mans": {
-            "prob_stimata": 14.4,
+            "prob_stimata": 14.2,
             "ultimo_match": "05/12 20:45"
         },
         "Willem II": {
-            "prob_stimata": 8.0,
+            "prob_stimata": 8.6,
             "ultimo_match": "05/12 16:30"
         },
         "Feyenoord": {
-            "prob_stimata": 79.2,
+            "prob_stimata": 77.6,
             "ultimo_match": "05/12 16:30"
         },
         "Heerenveen": {
-            "prob_stimata": 60.8,
+            "prob_stimata": 60.6,
             "ultimo_match": "06/12 12:15"
         },
         "SC Cambuur": {
-            "prob_stimata": 19.0,
+            "prob_stimata": 19.1,
             "ultimo_match": "06/12 12:15"
         },
         "Ajax": {
@@ -238,47 +222,39 @@
             "ultimo_match": "06/12 14:30"
         },
         "FC Utrecht": {
-            "prob_stimata": 12.5,
+            "prob_stimata": 12.4,
             "ultimo_match": "06/12 14:30"
         },
         "Go Ahead Eagles": {
-            "prob_stimata": 19.4,
+            "prob_stimata": 19.5,
             "ultimo_match": "06/12 14:30"
         },
         "FC Twente Enschede": {
-            "prob_stimata": 59.7,
+            "prob_stimata": 59.6,
             "ultimo_match": "06/12 14:30"
         },
-        "Sporting Lisbon": {
-            "prob_stimata": 82.7,
-            "ultimo_match": "04/12 21:15"
-        },
-        "CS Maritimo": {
-            "prob_stimata": 5.6,
-            "ultimo_match": "04/12 21:15"
-        },
         "Nacional": {
-            "prob_stimata": 6.4,
+            "prob_stimata": 6.6,
             "ultimo_match": "05/12 16:30"
         },
         "Benfica": {
-            "prob_stimata": 81.8,
+            "prob_stimata": 81.4,
             "ultimo_match": "05/12 16:30"
         },
         "Santa Clara": {
-            "prob_stimata": 12.5,
+            "prob_stimata": 13.1,
             "ultimo_match": "05/12 19:00"
         },
         "FC Porto": {
-            "prob_stimata": 65.5,
+            "prob_stimata": 64.9,
             "ultimo_match": "05/12 19:00"
         },
         "Braga": {
-            "prob_stimata": 60.1,
+            "prob_stimata": 62.6,
             "ultimo_match": "05/12 21:30"
         },
         "Arouca": {
-            "prob_stimata": 16.5,
+            "prob_stimata": 14.9,
             "ultimo_match": "05/12 21:30"
         }
     }

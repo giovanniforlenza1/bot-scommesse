@@ -6438,6 +6438,97 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "38035f1b",
+            "modello": "omega",
+            "data_creazione": "05/12/2026",
+            "importo": 15.0,
+            "quota_totale": 1.85,
+            "ritorno_potenziale": 27.75,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "c392b1fa1b32963c5daf3a415a0dfc2a",
+                    "data": "06/12 20:45",
+                    "squadra_casa": "Milan",
+                    "squadra_trasferta": "Parma",
+                    "pronostico": "Vittoria Milan",
+                    "quota": 1.26,
+                    "bookmaker": "Smarkets",
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+                    "data": "06/12 18:00",
+                    "squadra_casa": "Juventus",
+                    "squadra_trasferta": "Udinese",
+                    "pronostico": "Vittoria Juventus",
+                    "quota": 1.47,
+                    "bookmaker": "Smarkets",
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "97c8317f",
+            "modello": "alpha",
+            "data_creazione": "05/12/2026",
+            "importo": 12.0,
+            "quota_totale": 2.27,
+            "ritorno_potenziale": 27.24,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "c392b1fa1b32963c5daf3a415a0dfc2a",
+                    "data": "06/12 20:45",
+                    "squadra_casa": "Milan",
+                    "squadra_trasferta": "Parma",
+                    "pronostico": "Over 1.5 Gol",
+                    "quota": 1.28,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "e14f8c52d44db0f33abb0c108145fb09",
+                    "data": "07/12 20:45",
+                    "squadra_casa": "Fiorentina",
+                    "squadra_trasferta": "Cagliari",
+                    "pronostico": "Vittoria Fiorentina",
+                    "quota": 1.77,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "c260817f",
+            "modello": "beta",
+            "data_creazione": "05/12/2026",
+            "importo": 12.0,
+            "quota_totale": 1.8,
+            "ritorno_potenziale": 21.6,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "c392b1fa1b32963c5daf3a415a0dfc2a",
+                    "data": "06/12 20:45",
+                    "squadra_casa": "Milan",
+                    "squadra_trasferta": "Parma",
+                    "pronostico": "Over 9.5 Calci d'Angolo",
+                    "quota": 1.8,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }

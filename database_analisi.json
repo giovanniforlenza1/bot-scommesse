@@ -1,22 +1,13 @@
 {
-    "ultimo_aggiornamento": "04/12/2026 04:28",
+    "ultimo_aggiornamento": "05/12/2026 12:02",
     "analisi": [
-        {
-            "id_partita": "7a3763ed676aa657abff78f841bb851c",
-            "data": "04/12 20:45",
-            "match": "Bologna - Roma",
-            "consiglio_algoritmo": "Vittoria Roma",
-            "probabilita_reale": 55.9,
-            "quota_equa": 1.79,
-            "lega": "soccer_italy_serie_a"
-        },
         {
             "id_partita": "a57d8cacc423d2a63545b240790dcdba",
             "data": "05/12 15:00",
             "match": "Monza - Como",
             "consiglio_algoritmo": "Vittoria Como",
-            "probabilita_reale": 67.0,
-            "quota_equa": 1.49,
+            "probabilita_reale": 65.7,
+            "quota_equa": 1.52,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -24,8 +15,8 @@
             "data": "05/12 18:00",
             "match": "Frosinone - Inter",
             "consiglio_algoritmo": "Vittoria Inter",
-            "probabilita_reale": 63.9,
-            "quota_equa": 1.56,
+            "probabilita_reale": 63.7,
+            "quota_equa": 1.57,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -33,8 +24,8 @@
             "data": "05/12 20:45",
             "match": "Napoli - Lecce",
             "consiglio_algoritmo": "Vittoria Napoli",
-            "probabilita_reale": 71.5,
-            "quota_equa": 1.4,
+            "probabilita_reale": 71.1,
+            "quota_equa": 1.41,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -42,8 +33,8 @@
             "data": "06/12 18:00",
             "match": "Juventus - Udinese",
             "consiglio_algoritmo": "Vittoria Juventus",
-            "probabilita_reale": 66.5,
-            "quota_equa": 1.5,
+            "probabilita_reale": 66.4,
+            "quota_equa": 1.51,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -51,8 +42,17 @@
             "data": "06/12 20:45",
             "match": "Milan - Parma",
             "consiglio_algoritmo": "Vittoria Milan",
-            "probabilita_reale": 78.3,
+            "probabilita_reale": 78.0,
             "quota_equa": 1.28,
+            "lega": "soccer_italy_serie_a"
+        },
+        {
+            "id_partita": "e14f8c52d44db0f33abb0c108145fb09",
+            "data": "07/12 20:45",
+            "match": "Fiorentina - Cagliari",
+            "consiglio_algoritmo": "Vittoria Fiorentina",
+            "probabilita_reale": 57.1,
+            "quota_equa": 1.75,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -60,8 +60,8 @@
             "data": "05/12 16:00",
             "match": "Aston Villa - Crystal Palace",
             "consiglio_algoritmo": "Vittoria Aston Villa",
-            "probabilita_reale": 56.9,
-            "quota_equa": 1.76,
+            "probabilita_reale": 57.2,
+            "quota_equa": 1.75,
             "lega": "soccer_epl"
         },
         {
@@ -69,8 +69,8 @@
             "data": "05/12 16:00",
             "match": "Bournemouth - Hull City",
             "consiglio_algoritmo": "Vittoria Bournemouth",
-            "probabilita_reale": 68.6,
-            "quota_equa": 1.46,
+            "probabilita_reale": 69.6,
+            "quota_equa": 1.44,
             "lega": "soccer_epl"
         },
         {
@@ -78,8 +78,8 @@
             "data": "05/12 16:00",
             "match": "Manchester United - Coventry City",
             "consiglio_algoritmo": "Vittoria Manchester United",
-            "probabilita_reale": 62.4,
-            "quota_equa": 1.6,
+            "probabilita_reale": 60.8,
+            "quota_equa": 1.65,
             "lega": "soccer_epl"
         },
         {
@@ -87,8 +87,8 @@
             "data": "05/12 16:00",
             "match": "Leeds United - Ipswich Town",
             "consiglio_algoritmo": "Vittoria Leeds United",
-            "probabilita_reale": 65.2,
-            "quota_equa": 1.53,
+            "probabilita_reale": 66.5,
+            "quota_equa": 1.5,
             "lega": "soccer_epl"
         },
         {
@@ -96,7 +96,7 @@
             "data": "06/12 15:00",
             "match": "Newcastle United - Sunderland",
             "consiglio_algoritmo": "Vittoria Newcastle United",
-            "probabilita_reale": 53.2,
+            "probabilita_reale": 53.1,
             "quota_equa": 1.88,
             "lega": "soccer_epl"
         },
@@ -105,17 +105,8 @@
             "data": "05/12 16:15",
             "match": "Rayo Vallecano - Levante",
             "consiglio_algoritmo": "Vittoria Rayo Vallecano",
-            "probabilita_reale": 53.2,
-            "quota_equa": 1.88,
-            "lega": "soccer_spain_la_liga"
-        },
-        {
-            "id_partita": "378d4432ce400c83859123281c1189de",
-            "data": "05/12 18:30",
-            "match": "Villarreal - Real Sociedad",
-            "consiglio_algoritmo": "Vittoria Villarreal",
-            "probabilita_reale": 54.1,
-            "quota_equa": 1.85,
+            "probabilita_reale": 53.4,
+            "quota_equa": 1.87,
             "lega": "soccer_spain_la_liga"
         },
         {
@@ -123,8 +114,8 @@
             "data": "05/12 21:00",
             "match": "Barcelona - Celta Vigo",
             "consiglio_algoritmo": "Vittoria Barcelona",
-            "probabilita_reale": 82.2,
-            "quota_equa": 1.22,
+            "probabilita_reale": 80.6,
+            "quota_equa": 1.24,
             "lega": "soccer_spain_la_liga"
         },
         {
@@ -132,8 +123,8 @@
             "data": "06/12 16:15",
             "match": "Athletic Bilbao - Real Madrid",
             "consiglio_algoritmo": "Vittoria Real Madrid",
-            "probabilita_reale": 60.2,
-            "quota_equa": 1.66,
+            "probabilita_reale": 61.5,
+            "quota_equa": 1.63,
             "lega": "soccer_spain_la_liga"
         },
         {
@@ -141,26 +132,26 @@
             "data": "06/12 21:00",
             "match": "Atlético Madrid - Betis Siviglia",
             "consiglio_algoritmo": "Vittoria Atlético Madrid",
-            "probabilita_reale": 58.3,
-            "quota_equa": 1.72,
+            "probabilita_reale": 59.4,
+            "quota_equa": 1.68,
             "lega": "soccer_spain_la_liga"
         },
         {
-            "id_partita": "4535d59d6670cc8342d5e6b40ce76fb4",
-            "data": "04/12 20:30",
-            "match": "Bayern Monaco - SC Paderborn",
-            "consiglio_algoritmo": "Vittoria Bayern Monaco",
-            "probabilita_reale": 83.2,
-            "quota_equa": 1.2,
-            "lega": "soccer_germany_bundesliga"
+            "id_partita": "dce7c3c907eb304c1884dc9f87ecda2f",
+            "data": "07/12 21:00",
+            "match": "Sevilla - Málaga",
+            "consiglio_algoritmo": "Vittoria Sevilla",
+            "probabilita_reale": 66.0,
+            "quota_equa": 1.52,
+            "lega": "soccer_spain_la_liga"
         },
         {
             "id_partita": "a7ef7acc0225e0ff03816f515299f248",
             "data": "05/12 15:30",
             "match": "Bayer Leverkusen - Borussia Monchengladbach",
             "consiglio_algoritmo": "Vittoria Bayer Leverkusen",
-            "probabilita_reale": 74.1,
-            "quota_equa": 1.35,
+            "probabilita_reale": 72.3,
+            "quota_equa": 1.38,
             "lega": "soccer_germany_bundesliga"
         },
         {
@@ -168,8 +159,8 @@
             "data": "05/12 15:30",
             "match": "RB Leipzig - FSV Mainz 05",
             "consiglio_algoritmo": "Vittoria RB Leipzig",
-            "probabilita_reale": 62.3,
-            "quota_equa": 1.61,
+            "probabilita_reale": 61.5,
+            "quota_equa": 1.63,
             "lega": "soccer_germany_bundesliga"
         },
         {
@@ -177,8 +168,8 @@
             "data": "05/12 15:30",
             "match": "SC Freiburg - TSG Hoffenheim",
             "consiglio_algoritmo": "Vittoria SC Freiburg",
-            "probabilita_reale": 51.3,
-            "quota_equa": 1.95,
+            "probabilita_reale": 52.3,
+            "quota_equa": 1.91,
             "lega": "soccer_germany_bundesliga"
         },
         {
@@ -186,7 +177,7 @@
             "data": "06/12 15:30",
             "match": "FC Schalke 04 - Borussia Dortmund",
             "consiglio_algoritmo": "Vittoria Borussia Dortmund",
-            "probabilita_reale": 58.1,
+            "probabilita_reale": 58.3,
             "quota_equa": 1.72,
             "lega": "soccer_germany_bundesliga"
         },
@@ -195,26 +186,17 @@
             "data": "06/12 17:30",
             "match": "Elversberg - VfB Stuttgart",
             "consiglio_algoritmo": "Vittoria VfB Stuttgart",
-            "probabilita_reale": 51.3,
+            "probabilita_reale": 51.2,
             "quota_equa": 1.95,
             "lega": "soccer_germany_bundesliga"
-        },
-        {
-            "id_partita": "2d7a5b011f0c4376e6b5ecf66eb23c38",
-            "data": "04/12 20:45",
-            "match": "Toulouse - PSG",
-            "consiglio_algoritmo": "Vittoria PSG",
-            "probabilita_reale": 65.7,
-            "quota_equa": 1.52,
-            "lega": "soccer_france_ligue_one"
         },
         {
             "id_partita": "0664eb46841c1e73a465bfca504b9b54",
             "data": "05/12 17:15",
             "match": "Lille - Auxerre",
             "consiglio_algoritmo": "Vittoria Lille",
-            "probabilita_reale": 64.1,
-            "quota_equa": 1.56,
+            "probabilita_reale": 67.4,
+            "quota_equa": 1.48,
             "lega": "soccer_france_ligue_one"
         },
         {
@@ -222,8 +204,8 @@
             "data": "05/12 20:45",
             "match": "AS Monaco - Angers",
             "consiglio_algoritmo": "Vittoria AS Monaco",
-            "probabilita_reale": 75.0,
-            "quota_equa": 1.33,
+            "probabilita_reale": 75.5,
+            "quota_equa": 1.32,
             "lega": "soccer_france_ligue_one"
         },
         {
@@ -231,8 +213,8 @@
             "data": "05/12 20:45",
             "match": "RC Lens - Le Havre",
             "consiglio_algoritmo": "Vittoria RC Lens",
-            "probabilita_reale": 71.0,
-            "quota_equa": 1.41,
+            "probabilita_reale": 71.2,
+            "quota_equa": 1.4,
             "lega": "soccer_france_ligue_one"
         },
         {
@@ -240,8 +222,8 @@
             "data": "05/12 20:45",
             "match": "Paris - Le Mans",
             "consiglio_algoritmo": "Vittoria Paris",
-            "probabilita_reale": 65.4,
-            "quota_equa": 1.53,
+            "probabilita_reale": 65.7,
+            "quota_equa": 1.52,
             "lega": "soccer_france_ligue_one"
         },
         {
@@ -249,8 +231,8 @@
             "data": "05/12 16:30",
             "match": "Willem II - Feyenoord",
             "consiglio_algoritmo": "Vittoria Feyenoord",
-            "probabilita_reale": 79.2,
-            "quota_equa": 1.26,
+            "probabilita_reale": 77.6,
+            "quota_equa": 1.29,
             "lega": "soccer_netherlands_eredivisie"
         },
         {
@@ -258,8 +240,8 @@
             "data": "06/12 12:15",
             "match": "Heerenveen - SC Cambuur",
             "consiglio_algoritmo": "Vittoria Heerenveen",
-            "probabilita_reale": 60.8,
-            "quota_equa": 1.64,
+            "probabilita_reale": 60.6,
+            "quota_equa": 1.65,
             "lega": "soccer_netherlands_eredivisie"
         },
         {
@@ -276,26 +258,17 @@
             "data": "06/12 14:30",
             "match": "Go Ahead Eagles - FC Twente Enschede",
             "consiglio_algoritmo": "Vittoria FC Twente Enschede",
-            "probabilita_reale": 59.7,
-            "quota_equa": 1.67,
+            "probabilita_reale": 59.6,
+            "quota_equa": 1.68,
             "lega": "soccer_netherlands_eredivisie"
-        },
-        {
-            "id_partita": "56a02a03982a905c03953d377b5c6fca",
-            "data": "04/12 21:15",
-            "match": "Sporting Lisbon - CS Maritimo",
-            "consiglio_algoritmo": "Vittoria Sporting Lisbon",
-            "probabilita_reale": 82.7,
-            "quota_equa": 1.21,
-            "lega": "soccer_portugal_primeira_liga"
         },
         {
             "id_partita": "db356900ca7369849202796ddb2f4de3",
             "data": "05/12 16:30",
             "match": "Nacional - Benfica",
             "consiglio_algoritmo": "Vittoria Benfica",
-            "probabilita_reale": 81.8,
-            "quota_equa": 1.22,
+            "probabilita_reale": 81.4,
+            "quota_equa": 1.23,
             "lega": "soccer_portugal_primeira_liga"
         },
         {
@@ -303,8 +276,8 @@
             "data": "05/12 19:00",
             "match": "Santa Clara - FC Porto",
             "consiglio_algoritmo": "Vittoria FC Porto",
-            "probabilita_reale": 65.5,
-            "quota_equa": 1.53,
+            "probabilita_reale": 64.9,
+            "quota_equa": 1.54,
             "lega": "soccer_portugal_primeira_liga"
         },
         {
@@ -312,8 +285,8 @@
             "data": "05/12 21:30",
             "match": "Braga - Arouca",
             "consiglio_algoritmo": "Vittoria Braga",
-            "probabilita_reale": 60.1,
-            "quota_equa": 1.67,
+            "probabilita_reale": 62.6,
+            "quota_equa": 1.6,
             "lega": "soccer_portugal_primeira_liga"
         }
     ]
