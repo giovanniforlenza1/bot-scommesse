@@ -6277,7 +6277,7 @@
             "importo": 12.0,
             "quota_totale": 2.59,
             "ritorno_potenziale": 31.08,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -6288,8 +6288,8 @@
                     "pronostico": "Over 1.5 Gol",
                     "quota": 1.28,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "4-4"
                 },
                 {
                     "id_partita": "a57d8cacc423d2a63545b240790dcdba",
@@ -6299,8 +6299,8 @@
                     "pronostico": "Vittoria Como",
                     "quota": 1.49,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "2-0"
                 },
                 {
                     "id_partita": "7d32e6e9bbd769e7d505467971c4d7ca",
@@ -6310,8 +6310,8 @@
                     "pronostico": "Vittoria Napoli",
                     "quota": 1.36,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "0-1"
                 }
             ]
         },
@@ -6322,7 +6322,7 @@
             "importo": 12.0,
             "quota_totale": 1.8,
             "ritorno_potenziale": 21.6,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "7d32e6e9bbd769e7d505467971c4d7ca",
@@ -6332,8 +6332,8 @@
                     "pronostico": "Over 9.5 Calci d'Angolo",
                     "quota": 1.8,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "15 Angoli"
                 }
             ]
         },
@@ -6344,7 +6344,7 @@
             "importo": 15.0,
             "quota_totale": 2.03,
             "ritorno_potenziale": 30.45,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "7d32e6e9bbd769e7d505467971c4d7ca",
@@ -6355,8 +6355,8 @@
                     "quota": 1.36,
                     "bookmaker": "1xBet",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "0-1"
                 },
                 {
                     "id_partita": "a57d8cacc423d2a63545b240790dcdba",
@@ -6367,8 +6367,8 @@
                     "quota": 1.49,
                     "bookmaker": "1xBet",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "2-0"
                 }
             ]
         },
@@ -6424,7 +6424,7 @@
             "importo": 12.0,
             "quota_totale": 1.8,
             "ritorno_potenziale": 21.6,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "11e1b8546651036ec5c70eb8e91bb622",
@@ -6434,8 +6434,8 @@
                     "pronostico": "Over 9.5 Calci d'Angolo",
                     "quota": 1.8,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "12 Angoli"
                 }
             ]
         },
