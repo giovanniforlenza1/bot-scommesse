@@ -6401,8 +6401,8 @@
                     "pronostico": "Over 1.5 Gol",
                     "quota": 1.28,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "2-2"
                 },
                 {
                     "id_partita": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
@@ -6412,8 +6412,8 @@
                     "pronostico": "Vittoria Juventus",
                     "quota": 1.48,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "4-0"
                 }
             ]
         },
@@ -6446,7 +6446,7 @@
             "importo": 15.0,
             "quota_totale": 1.85,
             "ritorno_potenziale": 27.75,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "c392b1fa1b32963c5daf3a415a0dfc2a",
@@ -6457,8 +6457,8 @@
                     "quota": 1.26,
                     "bookmaker": "Smarkets",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "1-0"
                 },
                 {
                     "id_partita": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
@@ -6469,8 +6469,8 @@
                     "quota": 1.47,
                     "bookmaker": "Smarkets",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "4-0"
                 }
             ]
         },
@@ -6481,7 +6481,7 @@
             "importo": 12.0,
             "quota_totale": 2.27,
             "ritorno_potenziale": 27.24,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -6492,8 +6492,8 @@
                     "pronostico": "Over 1.5 Gol",
                     "quota": 1.28,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "1-0"
                 },
                 {
                     "id_partita": "e14f8c52d44db0f33abb0c108145fb09",
@@ -6515,7 +6515,7 @@
             "importo": 12.0,
             "quota_totale": 1.8,
             "ritorno_potenziale": 21.6,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "c392b1fa1b32963c5daf3a415a0dfc2a",
@@ -6525,8 +6525,8 @@
                     "pronostico": "Over 9.5 Calci d'Angolo",
                     "quota": 1.8,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "11 Angoli"
                 }
             ]
         },
@@ -6594,7 +6594,7 @@
             "importo": 12.0,
             "quota_totale": 1.58,
             "ritorno_potenziale": 18.96,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "7b643abf36a551631acaae1f1a8e01f6",
@@ -6604,8 +6604,8 @@
                     "pronostico": "Over 8.5 Calci d'Angolo",
                     "quota": 1.58,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "11 Angoli"
                 }
             ]
         }
