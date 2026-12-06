@@ -6529,6 +6529,85 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "ae8d59f0",
+            "modello": "omega",
+            "data_creazione": "06/12/2026",
+            "importo": 15.0,
+            "quota_totale": 1.76,
+            "ritorno_potenziale": 26.4,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "e14f8c52d44db0f33abb0c108145fb09",
+                    "data": "07/12 20:45",
+                    "squadra_casa": "Fiorentina",
+                    "squadra_trasferta": "Cagliari",
+                    "pronostico": "Vittoria Fiorentina",
+                    "quota": 1.76,
+                    "bookmaker": "Smarkets",
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "ca5edeaa",
+            "modello": "alpha",
+            "data_creazione": "06/12/2026",
+            "importo": 12.0,
+            "quota_totale": 2.1,
+            "ritorno_potenziale": 25.2,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "b179b898dfd55412a2e75dfe42752adc",
+                    "data": "07/12 18:30",
+                    "squadra_casa": "Venezia",
+                    "squadra_trasferta": "Sassuolo",
+                    "pronostico": "Under 3.5 Gol",
+                    "quota": 1.34,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "c9c3058395e023c35505d79c505f7c23",
+                    "data": "08/12 21:00",
+                    "squadra_casa": "Roma",
+                    "squadra_trasferta": "Sporting Lisbon",
+                    "pronostico": "Vittoria Roma",
+                    "quota": 1.57,
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "d9ab2d81",
+            "modello": "beta",
+            "data_creazione": "06/12/2026",
+            "importo": 12.0,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 18.96,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "7b643abf36a551631acaae1f1a8e01f6",
+                    "data": "06/12 15:00",
+                    "squadra_casa": "Lazio",
+                    "squadra_trasferta": "Atalanta",
+                    "pronostico": "Over 8.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
