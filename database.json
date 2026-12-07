@@ -6608,6 +6608,85 @@
                     "risultato_reale": "11 Angoli"
                 }
             ]
+        },
+        {
+            "id": "a6df5e30",
+            "modello": "omega",
+            "data_creazione": "07/12/2026",
+            "importo": 15.0,
+            "quota_totale": 1.53,
+            "ritorno_potenziale": 22.95,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "c9c3058395e023c35505d79c505f7c23",
+                    "data": "08/12 21:00",
+                    "squadra_casa": "Roma",
+                    "squadra_trasferta": "Sporting Lisbon",
+                    "pronostico": "Vittoria Roma",
+                    "quota": 1.53,
+                    "bookmaker": "1xBet",
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "4e487021",
+            "modello": "alpha",
+            "data_creazione": "07/12/2026",
+            "importo": 12.0,
+            "quota_totale": 2.8,
+            "ritorno_potenziale": 33.6,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "be2b45def43d95fa2344420b4290e22c",
+                    "data": "08/12 21:00",
+                    "squadra_casa": "Napoli",
+                    "squadra_trasferta": "Club Brugge",
+                    "pronostico": "Vittoria Napoli",
+                    "quota": 1.82,
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "d4ac366d8f949adc772695474ea5487e",
+                    "data": "09/12 21:00",
+                    "squadra_casa": "Liverpool",
+                    "squadra_trasferta": "Porto",
+                    "pronostico": "Vittoria Liverpool",
+                    "quota": 1.54,
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "c5ba254f",
+            "modello": "beta",
+            "data_creazione": "07/12/2026",
+            "importo": 12.0,
+            "quota_totale": 1.57,
+            "ritorno_potenziale": 18.84,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "e14f8c52d44db0f33abb0c108145fb09",
+                    "data": "07/12 20:45",
+                    "squadra_casa": "Fiorentina",
+                    "squadra_trasferta": "Cagliari",
+                    "pronostico": "Under 10.5 Calci d'Angolo",
+                    "quota": 1.57,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
