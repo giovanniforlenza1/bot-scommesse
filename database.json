@@ -6687,6 +6687,96 @@
                     "risultato_reale": "11 Angoli"
                 }
             ]
+        },
+        {
+            "id": "807e695e",
+            "modello": "omega",
+            "data_creazione": "08/12/2026",
+            "importo": 15.0,
+            "quota_totale": 1.53,
+            "ritorno_potenziale": 22.95,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "d4ac366d8f949adc772695474ea5487e",
+                    "data": "09/12 21:00",
+                    "squadra_casa": "Liverpool",
+                    "squadra_trasferta": "Porto",
+                    "pronostico": "Vittoria Liverpool",
+                    "quota": 1.53,
+                    "bookmaker": "1xBet",
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "47925e93",
+            "modello": "alpha",
+            "data_creazione": "08/12/2026",
+            "importo": 12.0,
+            "quota_totale": 2.16,
+            "ritorno_potenziale": 25.92,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "2de9daab886f1298c62e23c7439b5a81",
+                    "data": "09/12 21:00",
+                    "squadra_casa": "VfB Stuttgart",
+                    "squadra_trasferta": "Lille",
+                    "pronostico": "Doppia Chance 1X (VfB Stuttgart)",
+                    "quota": 1.3,
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "c37eddcccf96c6e365db48d92361243e",
+                    "data": "08/12 21:00",
+                    "squadra_casa": "Aston Villa",
+                    "squadra_trasferta": "PSG",
+                    "pronostico": "Doppia Chance X2 (PSG)",
+                    "quota": 1.3,
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "0a39ca511dc2a00eddcfdbdef9235655",
+                    "data": "10/12 18:45",
+                    "squadra_casa": "Hapoel Be'er Sheva",
+                    "squadra_trasferta": "Juventus",
+                    "pronostico": "Over 1.5 Gol",
+                    "quota": 1.28,
+                    "lega": "soccer_uefa_europa_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "ebaa7285",
+            "modello": "beta",
+            "data_creazione": "08/12/2026",
+            "importo": 12.0,
+            "quota_totale": 1.75,
+            "ritorno_potenziale": 21.0,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "9aeb221243f84003c1857479e76c7c09",
+                    "data": "08/12 21:00",
+                    "squadra_casa": "AEK Athens",
+                    "squadra_trasferta": "Galatasaray",
+                    "pronostico": "Under 9.5 Calci d'Angolo",
+                    "quota": 1.75,
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
