@@ -6503,8 +6503,8 @@
                     "pronostico": "Vittoria Fiorentina",
                     "quota": 1.77,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "3-1"
                 }
             ]
         },
@@ -6537,7 +6537,7 @@
             "importo": 15.0,
             "quota_totale": 1.76,
             "ritorno_potenziale": 26.4,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "e14f8c52d44db0f33abb0c108145fb09",
@@ -6548,8 +6548,8 @@
                     "quota": 1.76,
                     "bookmaker": "Smarkets",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "3-1"
                 }
             ]
         },
@@ -6571,8 +6571,8 @@
                     "pronostico": "Under 3.5 Gol",
                     "quota": 1.34,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "2-1"
                 },
                 {
                     "id_partita": "c9c3058395e023c35505d79c505f7c23",
@@ -6673,7 +6673,7 @@
             "importo": 12.0,
             "quota_totale": 1.57,
             "ritorno_potenziale": 18.84,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "e14f8c52d44db0f33abb0c108145fb09",
@@ -6683,8 +6683,8 @@
                     "pronostico": "Under 10.5 Calci d'Angolo",
                     "quota": 1.57,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "11 Angoli"
                 }
             ]
         }
