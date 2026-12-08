@@ -1,10 +1,9 @@
 {
   "status": "WAITING_APPROVAL",
-  "rubrica": "VERDETTO_CAMPO",
-  "caption": "📊 Zero promesse: ogni operazione resta tracciata a database (147 chiuse, 59% di precisione).\n\n📲 Segui i modelli gratis su Telegram (Link in Bio).\n\n#SBRLab #Trasparenza #Calcio #StatisticheCalcio #SerieA",
+  "rubrica": "PARTITA_TRAPPOLA",
+  "caption": "🛡️ Saper stare fermi vale quanto una lettura perfetta. In SBR Lab si entra solo quando i numeri danno un vantaggio reale.\n\n📲 Scopri il metodo gratis su Telegram (Link in Bio).\n\n#SBRLab #Disciplina #Calcio #AnalisiTattica #DataScience",
   "created_at": "08/12/2026",
   "ultimi_titoli": [
-    "RITMO A SENSO UNICO.",
     "LA TRAPPOLA DELLE FAVORITE.",
     "IL MITO DEL FATTORE CAMPO.",
     "IL CAMPO PARLA.",
@@ -13,12 +12,13 @@
     "RITMO A SENSO UNICO.",
     "LA TRAPPOLA DELLE FAVORITE.",
     "IL MITO DEL FATTORE CAMPO.",
-    "IL CAMPO PARLA."
+    "IL CAMPO PARLA.",
+    "LA FORZA DI STARE FERMI."
   ],
   "ultimi_match": [
     "Marseille - Le Mans",
     "Torino - Lazio",
     "Frosinone - Inter"
   ],
-  "indice_rotazione": 46
+  "indice_rotazione": 47
 }
