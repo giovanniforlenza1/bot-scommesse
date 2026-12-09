@@ -6777,6 +6777,108 @@
                     "risultato_reale": "10 Angoli"
                 }
             ]
+        },
+        {
+            "id": "5d253604",
+            "modello": "omega",
+            "data_creazione": "09/12/2026",
+            "importo": 15.0,
+            "quota_totale": 1.66,
+            "ritorno_potenziale": 24.9,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "d62405187df08a62c8248b1e99618f92",
+                    "data": "10/12 21:00",
+                    "squadra_casa": "Bournemouth",
+                    "squadra_trasferta": "Viktoria Plzeň",
+                    "pronostico": "Vittoria Bournemouth",
+                    "quota": 1.28,
+                    "bookmaker": "Eurobet",
+                    "lega": "soccer_uefa_europa_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "0a39ca511dc2a00eddcfdbdef9235655",
+                    "data": "10/12 18:45",
+                    "squadra_casa": "Hapoel Be'er Sheva",
+                    "squadra_trasferta": "Juventus",
+                    "pronostico": "Vittoria Juventus",
+                    "quota": 1.3,
+                    "bookmaker": "Sisal",
+                    "lega": "soccer_uefa_europa_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "ca5b671d",
+            "modello": "alpha",
+            "data_creazione": "09/12/2026",
+            "importo": 12.0,
+            "quota_totale": 2.49,
+            "ritorno_potenziale": 29.88,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "02ef18ded1d7ed2c53c83802f1b260a4",
+                    "data": "09/12 18:45",
+                    "squadra_casa": "ŠK Slovan Bratislava",
+                    "squadra_trasferta": "Shakhtar Donetsk",
+                    "pronostico": "Under 3.5 Gol",
+                    "quota": 1.32,
+                    "lega": "soccer_uefa_champs_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "edbdd61fe8779811320eb3fccbaa7c04",
+                    "data": "10/12 18:45",
+                    "squadra_casa": "FC Ararat-Armenia",
+                    "squadra_trasferta": "NEC Nijmegen",
+                    "pronostico": "Vittoria NEC Nijmegen",
+                    "quota": 1.45,
+                    "lega": "soccer_uefa_europa_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "53e8fe5cddc0274fa5b093aa1c31b239",
+                    "data": "10/12 21:00",
+                    "squadra_casa": "Milan",
+                    "squadra_trasferta": "Sunderland",
+                    "pronostico": "Under 3.5 Gol",
+                    "quota": 1.3,
+                    "lega": "soccer_uefa_europa_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "0d30e95f",
+            "modello": "beta",
+            "data_creazione": "09/12/2026",
+            "importo": 12.0,
+            "quota_totale": 1.8,
+            "ritorno_potenziale": 21.6,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "0a39ca511dc2a00eddcfdbdef9235655",
+                    "data": "10/12 18:45",
+                    "squadra_casa": "Hapoel Be'er Sheva",
+                    "squadra_trasferta": "Juventus",
+                    "pronostico": "Over 9.5 Calci d'Angolo",
+                    "quota": 1.8,
+                    "lega": "soccer_uefa_europa_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
