@@ -6639,7 +6639,7 @@
             "importo": 12.0,
             "quota_totale": 2.8,
             "ritorno_potenziale": 33.6,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -6661,8 +6661,8 @@
                     "pronostico": "Vittoria Liverpool",
                     "quota": 1.54,
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "1-2"
                 }
             ]
         },
@@ -6695,7 +6695,7 @@
             "importo": 15.0,
             "quota_totale": 1.53,
             "ritorno_potenziale": 22.95,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "d4ac366d8f949adc772695474ea5487e",
@@ -6706,8 +6706,8 @@
                     "quota": 1.53,
                     "bookmaker": "1xBet",
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "1-2"
                 }
             ]
         },
@@ -6718,7 +6718,7 @@
             "importo": 12.0,
             "quota_totale": 2.16,
             "ritorno_potenziale": 25.92,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -6729,8 +6729,8 @@
                     "pronostico": "Doppia Chance 1X (VfB Stuttgart)",
                     "quota": 1.3,
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "0-1"
                 },
                 {
                     "id_partita": "c37eddcccf96c6e365db48d92361243e",
@@ -6831,8 +6831,8 @@
                     "pronostico": "Under 3.5 Gol",
                     "quota": 1.32,
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "0-3"
                 },
                 {
                     "id_partita": "edbdd61fe8779811320eb3fccbaa7c04",
