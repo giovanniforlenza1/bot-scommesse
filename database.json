@@ -6560,7 +6560,7 @@
             "importo": 12.0,
             "quota_totale": 2.1,
             "ritorno_potenziale": 25.2,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -6582,8 +6582,8 @@
                     "pronostico": "Vittoria Roma",
                     "quota": 1.57,
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "0-0"
                 }
             ]
         },
@@ -6616,7 +6616,7 @@
             "importo": 15.0,
             "quota_totale": 1.53,
             "ritorno_potenziale": 22.95,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "c9c3058395e023c35505d79c505f7c23",
@@ -6627,8 +6627,8 @@
                     "quota": 1.53,
                     "bookmaker": "1xBet",
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "0-0"
                 }
             ]
         },
@@ -6650,8 +6650,8 @@
                     "pronostico": "Vittoria Napoli",
                     "quota": 1.82,
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "2-1"
                 },
                 {
                     "id_partita": "d4ac366d8f949adc772695474ea5487e",
@@ -6740,8 +6740,8 @@
                     "pronostico": "Doppia Chance X2 (PSG)",
                     "quota": 1.3,
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "1-1"
                 },
                 {
                     "id_partita": "0a39ca511dc2a00eddcfdbdef9235655",
@@ -6763,7 +6763,7 @@
             "importo": 12.0,
             "quota_totale": 1.75,
             "ritorno_potenziale": 21.0,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "9aeb221243f84003c1857479e76c7c09",
@@ -6773,8 +6773,8 @@
                     "pronostico": "Under 9.5 Calci d'Angolo",
                     "quota": 1.75,
                     "lega": "soccer_uefa_champs_league",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "10 Angoli"
                 }
             ]
         }
