@@ -6879,6 +6879,108 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "49806829",
+            "modello": "omega",
+            "data_creazione": "10/12/2026",
+            "importo": 15.0,
+            "quota_totale": 1.81,
+            "ritorno_potenziale": 27.15,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "d7f2662c36686eba478012abd04ebb5d",
+                    "data": "10/12 18:45",
+                    "squadra_casa": "Lincoln Red Imps",
+                    "squadra_trasferta": "FC Midtjylland",
+                    "pronostico": "Vittoria FC Midtjylland",
+                    "quota": 1.29,
+                    "bookmaker": "Betway",
+                    "lega": "soccer_uefa_europa_conference_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "9ed3808ef7c272c73b32dd262d26ce22",
+                    "data": "10/12 18:45",
+                    "squadra_casa": "FC Iberia 1999",
+                    "squadra_trasferta": "Red Star Belgrade",
+                    "pronostico": "Vittoria Red Star Belgrade",
+                    "quota": 1.4,
+                    "bookmaker": "Unibet / Eurobet",
+                    "lega": "soccer_uefa_europa_conference_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "03239fea",
+            "modello": "alpha",
+            "data_creazione": "10/12/2026",
+            "importo": 12.0,
+            "quota_totale": 2.49,
+            "ritorno_potenziale": 29.88,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "1b63a3566be0565c98f62582f98a34e3",
+                    "data": "11/12 20:45",
+                    "squadra_casa": "Udinese",
+                    "squadra_trasferta": "Frosinone",
+                    "pronostico": "Over 1.5 Gol",
+                    "quota": 1.28,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "6e75fd0183488ce2a880e4f6d750f38a",
+                    "data": "10/12 21:00",
+                    "squadra_casa": "PFC Levski Sofia",
+                    "squadra_trasferta": "Lillestrom",
+                    "pronostico": "Under 3.5 Gol",
+                    "quota": 1.28,
+                    "lega": "soccer_uefa_europa_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "29b7977e60b22e9a6f53559a55d5c4e9",
+                    "data": "10/12 18:45",
+                    "squadra_casa": "AZ Alkmaar",
+                    "squadra_trasferta": "SK Sturm Graz",
+                    "pronostico": "Vittoria AZ Alkmaar",
+                    "quota": 1.52,
+                    "lega": "soccer_uefa_europa_league",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "a3246b84",
+            "modello": "beta",
+            "data_creazione": "10/12/2026",
+            "importo": 12.0,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 18.96,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "1b63a3566be0565c98f62582f98a34e3",
+                    "data": "11/12 20:45",
+                    "squadra_casa": "Udinese",
+                    "squadra_trasferta": "Frosinone",
+                    "pronostico": "Over 8.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
