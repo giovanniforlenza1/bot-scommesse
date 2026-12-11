@@ -6981,6 +6981,96 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "185d7614",
+            "modello": "omega",
+            "data_creazione": "11/12/2026",
+            "importo": 15.0,
+            "quota_totale": 1.66,
+            "ritorno_potenziale": 24.9,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "2b8890e5bd604e0c0a81a306d2e26db5",
+                    "data": "12/12 20:45",
+                    "squadra_casa": "Como",
+                    "squadra_trasferta": "Bologna",
+                    "pronostico": "Vittoria Como",
+                    "quota": 1.66,
+                    "bookmaker": "Smarkets",
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "040e58db",
+            "modello": "alpha",
+            "data_creazione": "11/12/2026",
+            "importo": 12.0,
+            "quota_totale": 2.2,
+            "ritorno_potenziale": 26.4,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "e7d99229906cb5415e41b96f3e1319bc",
+                    "data": "12/12 15:00",
+                    "squadra_casa": "Cagliari",
+                    "squadra_trasferta": "Venezia",
+                    "pronostico": "Under 3.5 Gol",
+                    "quota": 1.28,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "2b8890e5bd604e0c0a81a306d2e26db5",
+                    "data": "12/12 20:45",
+                    "squadra_casa": "Como",
+                    "squadra_trasferta": "Bologna",
+                    "pronostico": "Under 3.5 Gol",
+                    "quota": 1.34,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "a58eaac8980a07528ed33f8cca1c581b",
+                    "data": "13/12 15:00",
+                    "squadra_casa": "Inter",
+                    "squadra_trasferta": "Torino",
+                    "pronostico": "Over 1.5 Gol",
+                    "quota": 1.28,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "d7f8d9bf",
+            "modello": "beta",
+            "data_creazione": "11/12/2026",
+            "importo": 12.0,
+            "quota_totale": 1.8,
+            "ritorno_potenziale": 21.6,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "56d607f7a2c1f59158ac8ebddcad0d49",
+                    "data": "12/12 18:00",
+                    "squadra_casa": "Lecce",
+                    "squadra_trasferta": "Sassuolo",
+                    "pronostico": "Over 9.5 Calci d'Angolo",
+                    "quota": 1.8,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }

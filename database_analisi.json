@@ -1,220 +1,13 @@
 {
-    "ultimo_aggiornamento": "10/12/2026 18:07",
+    "ultimo_aggiornamento": "11/12/2026 19:33",
     "analisi": [
-        {
-            "id_partita": "29b7977e60b22e9a6f53559a55d5c4e9",
-            "data": "10/12 18:45",
-            "match": "AZ Alkmaar - SK Sturm Graz",
-            "consiglio_algoritmo": "Vittoria AZ Alkmaar",
-            "probabilita_reale": 65.0,
-            "quota_equa": 1.54,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "7a3ee787c3b9e721e3198a75f1c73f6c",
-            "data": "10/12 18:45",
-            "match": "Jagiellonia Białystok - Crystal Palace",
-            "consiglio_algoritmo": "Vittoria Crystal Palace",
-            "probabilita_reale": 51.4,
-            "quota_equa": 1.95,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "8db8757f07e81f9737b3023f4f23a6c7",
-            "data": "10/12 18:45",
-            "match": "Rennes - Dinamo Zagreb",
-            "consiglio_algoritmo": "Vittoria Rennes",
-            "probabilita_reale": 55.4,
-            "quota_equa": 1.81,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "edbdd61fe8779811320eb3fccbaa7c04",
-            "data": "10/12 18:45",
-            "match": "FC Ararat-Armenia - NEC Nijmegen",
-            "consiglio_algoritmo": "Vittoria NEC Nijmegen",
-            "probabilita_reale": 64.2,
-            "quota_equa": 1.56,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "0a39ca511dc2a00eddcfdbdef9235655",
-            "data": "10/12 18:45",
-            "match": "Hapoel Be'er Sheva - Juventus",
-            "consiglio_algoritmo": "Vittoria Juventus",
-            "probabilita_reale": 75.3,
-            "quota_equa": 1.33,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "d53edd76832cb10e01dc73412241d3f4",
-            "data": "10/12 18:45",
-            "match": "NK Celje - Olympiakos Piraeus",
-            "consiglio_algoritmo": "Vittoria Olympiakos Piraeus",
-            "probabilita_reale": 65.6,
-            "quota_equa": 1.52,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "125a811d4892638eccd0ef01051664c9",
-            "data": "10/12 21:00",
-            "match": "Bayer Leverkusen - Besiktas JK",
-            "consiglio_algoritmo": "Vittoria Bayer Leverkusen",
-            "probabilita_reale": 67.5,
-            "quota_equa": 1.48,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "1d860010d70f018a5ea87b50f00d44de",
-            "data": "10/12 21:00",
-            "match": "Benfica - OFI Crete",
-            "consiglio_algoritmo": "Vittoria Benfica",
-            "probabilita_reale": 86.7,
-            "quota_equa": 1.15,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "d62405187df08a62c8248b1e99618f92",
-            "data": "10/12 21:00",
-            "match": "Bournemouth - Viktoria Plzeň",
-            "consiglio_algoritmo": "Vittoria Bournemouth",
-            "probabilita_reale": 73.3,
-            "quota_equa": 1.36,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "6e75fd0183488ce2a880e4f6d750f38a",
-            "data": "10/12 21:00",
-            "match": "PFC Levski Sofia - Lillestrom",
-            "consiglio_algoritmo": "Vittoria PFC Levski Sofia",
-            "probabilita_reale": 54.6,
-            "quota_equa": 1.83,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "e0e928315b7daa85f25d40219a120598",
-            "data": "10/12 21:00",
-            "match": "Real Sociedad - Torreense",
-            "consiglio_algoritmo": "Vittoria Real Sociedad",
-            "probabilita_reale": 82.2,
-            "quota_equa": 1.22,
-            "lega": "soccer_uefa_europa_league"
-        },
-        {
-            "id_partita": "23d7ab98be2847a627ca6657665ce228",
-            "data": "10/12 18:45",
-            "match": "Riga - Atalanta BC",
-            "consiglio_algoritmo": "Vittoria Atalanta BC",
-            "probabilita_reale": 64.8,
-            "quota_equa": 1.54,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "4458dae1c0484d55d68e30a7c4a3ab2e",
-            "data": "10/12 18:45",
-            "match": "FC Copenhagen - FC Lugano",
-            "consiglio_algoritmo": "Vittoria FC Copenhagen",
-            "probabilita_reale": 55.0,
-            "quota_equa": 1.82,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "9ed3808ef7c272c73b32dd262d26ce22",
-            "data": "10/12 18:45",
-            "match": "FC Iberia 1999 - Red Star Belgrade",
-            "consiglio_algoritmo": "Vittoria Red Star Belgrade",
-            "probabilita_reale": 69.7,
-            "quota_equa": 1.43,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "d7f2662c36686eba478012abd04ebb5d",
-            "data": "10/12 18:45",
-            "match": "Lincoln Red Imps - FC Midtjylland",
-            "consiglio_algoritmo": "Vittoria FC Midtjylland",
-            "probabilita_reale": 75.1,
-            "quota_equa": 1.33,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "161d35ff6d6df7a6b38137769b10291a",
-            "data": "10/12 18:45",
-            "match": "Trabzonspor - FK Jablonec",
-            "consiglio_algoritmo": "Vittoria Trabzonspor",
-            "probabilita_reale": 67.9,
-            "quota_equa": 1.47,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "e318db33dadbd04eb494dc55eb3b9765",
-            "data": "10/12 18:45",
-            "match": "Getafe - Inter Club d'Escaldes",
-            "consiglio_algoritmo": "Vittoria Getafe",
-            "probabilita_reale": 83.8,
-            "quota_equa": 1.19,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "5b40390c4ab04aac6ef0c8d56c7ea3e8",
-            "data": "10/12 18:45",
-            "match": "KuPS Kuopio - PFC CSKA Sofia",
-            "consiglio_algoritmo": "Vittoria PFC CSKA Sofia",
-            "probabilita_reale": 57.0,
-            "quota_equa": 1.76,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "ff290d105ac20027e8c132d11dda88b3",
-            "data": "10/12 18:45",
-            "match": "SC Freiburg - Panathinaikos",
-            "consiglio_algoritmo": "Vittoria SC Freiburg",
-            "probabilita_reale": 56.9,
-            "quota_equa": 1.76,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "b7d81ec1a9b52d428c59941a59e294de",
-            "data": "10/12 18:45",
-            "match": "SK Brann - SC Braga",
-            "consiglio_algoritmo": "Vittoria SC Braga",
-            "probabilita_reale": 55.9,
-            "quota_equa": 1.79,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "4251855bfa310239e70cc7bfd980448e",
-            "data": "10/12 21:00",
-            "match": "Brighton and Hove Albion - AS Monaco",
-            "consiglio_algoritmo": "Vittoria Brighton and Hove Albion",
-            "probabilita_reale": 61.6,
-            "quota_equa": 1.62,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "01a9f8664d7b121d0754ff42b160d224",
-            "data": "10/12 21:00",
-            "match": "Hearts - FK Borac Banja Luka",
-            "consiglio_algoritmo": "Vittoria Hearts",
-            "probabilita_reale": 61.1,
-            "quota_equa": 1.64,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
-        {
-            "id_partita": "c636bad74fdae8e9249d04dff17986f7",
-            "data": "10/12 21:00",
-            "match": "KF Egnatia - FK Kauno Žalgiris",
-            "consiglio_algoritmo": "Vittoria KF Egnatia",
-            "probabilita_reale": 56.6,
-            "quota_equa": 1.77,
-            "lega": "soccer_uefa_europa_conference_league"
-        },
         {
             "id_partita": "2b8890e5bd604e0c0a81a306d2e26db5",
             "data": "12/12 20:45",
             "match": "Como - Bologna",
             "consiglio_algoritmo": "Vittoria Como",
-            "probabilita_reale": 60.0,
-            "quota_equa": 1.67,
+            "probabilita_reale": 59.5,
+            "quota_equa": 1.68,
             "lega": "soccer_italy_serie_a"
         },
         {
@@ -231,26 +24,26 @@
             "data": "13/12 18:00",
             "match": "Parma - Fiorentina",
             "consiglio_algoritmo": "Vittoria Fiorentina",
-            "probabilita_reale": 60.0,
+            "probabilita_reale": 59.8,
             "quota_equa": 1.67,
             "lega": "soccer_italy_serie_a"
         },
         {
-            "id_partita": "6531f078db2bf0b53d3ea3c067f0ea9d",
-            "data": "12/12 16:00",
-            "match": "Liverpool - Leeds United",
-            "consiglio_algoritmo": "Vittoria Liverpool",
-            "probabilita_reale": 52.6,
-            "quota_equa": 1.9,
-            "lega": "soccer_epl"
+            "id_partita": "782e788027c3b83404872cc28710d661",
+            "data": "14/12 18:30",
+            "match": "Atalanta BC - Genoa",
+            "consiglio_algoritmo": "Vittoria Atalanta BC",
+            "probabilita_reale": 51.5,
+            "quota_equa": 1.94,
+            "lega": "soccer_italy_serie_a"
         },
         {
             "id_partita": "6f104e29ae14ebba34d3b1059afbb51b",
             "data": "12/12 18:30",
             "match": "Manchester City - Chelsea",
             "consiglio_algoritmo": "Vittoria Manchester City",
-            "probabilita_reale": 60.2,
-            "quota_equa": 1.66,
+            "probabilita_reale": 59.2,
+            "quota_equa": 1.69,
             "lega": "soccer_epl"
         },
         {
@@ -258,7 +51,7 @@
             "data": "13/12 15:00",
             "match": "Arsenal - Bournemouth",
             "consiglio_algoritmo": "Vittoria Arsenal",
-            "probabilita_reale": 59.0,
+            "probabilita_reale": 59.2,
             "quota_equa": 1.69,
             "lega": "soccer_epl"
         },
@@ -267,8 +60,8 @@
             "data": "13/12 15:00",
             "match": "Brighton and Hove Albion - Everton",
             "consiglio_algoritmo": "Vittoria Brighton and Hove Albion",
-            "probabilita_reale": 56.7,
-            "quota_equa": 1.76,
+            "probabilita_reale": 55.9,
+            "quota_equa": 1.79,
             "lega": "soccer_epl"
         },
         {
@@ -285,8 +78,8 @@
             "data": "12/12 18:30",
             "match": "Málaga - Barcelona",
             "consiglio_algoritmo": "Vittoria Barcelona",
-            "probabilita_reale": 84.9,
-            "quota_equa": 1.18,
+            "probabilita_reale": 85.4,
+            "quota_equa": 1.17,
             "lega": "soccer_spain_la_liga"
         },
         {
@@ -294,8 +87,8 @@
             "data": "12/12 21:00",
             "match": "Betis Siviglia - Real Racing Club de Santander",
             "consiglio_algoritmo": "Vittoria Betis Siviglia",
-            "probabilita_reale": 67.6,
-            "quota_equa": 1.48,
+            "probabilita_reale": 65.3,
+            "quota_equa": 1.53,
             "lega": "soccer_spain_la_liga"
         },
         {
@@ -303,17 +96,44 @@
             "data": "13/12 14:00",
             "match": "Atlético Madrid - Valencia",
             "consiglio_algoritmo": "Vittoria Atlético Madrid",
-            "probabilita_reale": 71.7,
+            "probabilita_reale": 72.0,
             "quota_equa": 1.39,
             "lega": "soccer_spain_la_liga"
+        },
+        {
+            "id_partita": "b3903b03cf419718be3c7cdb35cc803d",
+            "data": "13/12 18:30",
+            "match": "Real Sociedad - Getafe",
+            "consiglio_algoritmo": "Vittoria Real Sociedad",
+            "probabilita_reale": 61.1,
+            "quota_equa": 1.64,
+            "lega": "soccer_spain_la_liga"
+        },
+        {
+            "id_partita": "b0e098cb07f4916a905fbc0863b15492",
+            "data": "13/12 21:00",
+            "match": "Real Madrid - CA Osasuna",
+            "consiglio_algoritmo": "Vittoria Real Madrid",
+            "probabilita_reale": 84.8,
+            "quota_equa": 1.18,
+            "lega": "soccer_spain_la_liga"
+        },
+        {
+            "id_partita": "3baadc83020fffc88db62884a1069b73",
+            "data": "12/12 15:30",
+            "match": "1. Köln - RB Leipzig",
+            "consiglio_algoritmo": "Vittoria RB Leipzig",
+            "probabilita_reale": 51.2,
+            "quota_equa": 1.95,
+            "lega": "soccer_germany_bundesliga"
         },
         {
             "id_partita": "d8cb57580af2597eaa8fff65dce6c22f",
             "data": "12/12 15:30",
             "match": "Borussia Dortmund - Augsburg",
             "consiglio_algoritmo": "Vittoria Borussia Dortmund",
-            "probabilita_reale": 62.3,
-            "quota_equa": 1.6,
+            "probabilita_reale": 61.7,
+            "quota_equa": 1.62,
             "lega": "soccer_germany_bundesliga"
         },
         {
@@ -321,8 +141,8 @@
             "data": "12/12 15:30",
             "match": "VfB Stuttgart - Union Berlin",
             "consiglio_algoritmo": "Vittoria VfB Stuttgart",
-            "probabilita_reale": 68.4,
-            "quota_equa": 1.46,
+            "probabilita_reale": 67.8,
+            "quota_equa": 1.47,
             "lega": "soccer_germany_bundesliga"
         },
         {
@@ -330,17 +150,35 @@
             "data": "13/12 17:30",
             "match": "TSG Hoffenheim - Bayern Monaco",
             "consiglio_algoritmo": "Vittoria Bayern Monaco",
-            "probabilita_reale": 57.9,
-            "quota_equa": 1.73,
+            "probabilita_reale": 52.3,
+            "quota_equa": 1.91,
             "lega": "soccer_germany_bundesliga"
+        },
+        {
+            "id_partita": "142ab5c4e101ef1b5f5213d6d686ef2e",
+            "data": "13/12 19:30",
+            "match": "Werder Bremen - Bayer Leverkusen",
+            "consiglio_algoritmo": "Vittoria Bayer Leverkusen",
+            "probabilita_reale": 51.4,
+            "quota_equa": 1.95,
+            "lega": "soccer_germany_bundesliga"
+        },
+        {
+            "id_partita": "04006bf5491b1c28063fcc8f2dfeda90",
+            "data": "11/12 20:45",
+            "match": "Auxerre - Toulouse",
+            "consiglio_algoritmo": "Vittoria Toulouse",
+            "probabilita_reale": 51.6,
+            "quota_equa": 1.94,
+            "lega": "soccer_france_ligue_one"
         },
         {
             "id_partita": "8355d2b362515c39c6512b7ae68a9ee1",
             "data": "12/12 17:15",
             "match": "PSG - Paris",
             "consiglio_algoritmo": "Vittoria PSG",
-            "probabilita_reale": 66.3,
-            "quota_equa": 1.51,
+            "probabilita_reale": 66.5,
+            "quota_equa": 1.5,
             "lega": "soccer_france_ligue_one"
         },
         {
@@ -348,7 +186,7 @@
             "data": "12/12 20:45",
             "match": "Brest - Troyes",
             "consiglio_algoritmo": "Vittoria Brest",
-            "probabilita_reale": 53.4,
+            "probabilita_reale": 53.5,
             "quota_equa": 1.87,
             "lega": "soccer_france_ligue_one"
         },
@@ -357,7 +195,7 @@
             "data": "12/12 16:30",
             "match": "FC Utrecht - Fortuna Sittard",
             "consiglio_algoritmo": "Vittoria FC Utrecht",
-            "probabilita_reale": 55.5,
+            "probabilita_reale": 55.6,
             "quota_equa": 1.8,
             "lega": "soccer_netherlands_eredivisie"
         },
@@ -366,8 +204,8 @@
             "data": "12/12 18:45",
             "match": "Heerenveen - Go Ahead Eagles",
             "consiglio_algoritmo": "Vittoria Heerenveen",
-            "probabilita_reale": 55.7,
-            "quota_equa": 1.8,
+            "probabilita_reale": 56.0,
+            "quota_equa": 1.79,
             "lega": "soccer_netherlands_eredivisie"
         },
         {
@@ -375,8 +213,8 @@
             "data": "13/12 12:15",
             "match": "PSV Eindhoven - SC Telstar",
             "consiglio_algoritmo": "Vittoria PSV Eindhoven",
-            "probabilita_reale": 84.0,
-            "quota_equa": 1.19,
+            "probabilita_reale": 85.6,
+            "quota_equa": 1.17,
             "lega": "soccer_netherlands_eredivisie"
         },
         {
@@ -389,12 +227,30 @@
             "lega": "soccer_netherlands_eredivisie"
         },
         {
+            "id_partita": "0fd25d85589a571a7fa15bd76f9f6c2a",
+            "data": "13/12 20:00",
+            "match": "Ajax - SC Cambuur",
+            "consiglio_algoritmo": "Vittoria Ajax",
+            "probabilita_reale": 69.8,
+            "quota_equa": 1.43,
+            "lega": "soccer_netherlands_eredivisie"
+        },
+        {
             "id_partita": "477b0a9ba4b6f391f91e097122a1a0bf",
             "data": "12/12 21:30",
             "match": "Gil Vicente - Sporting Lisbon",
             "consiglio_algoritmo": "Vittoria Sporting Lisbon",
-            "probabilita_reale": 56.0,
-            "quota_equa": 1.79,
+            "probabilita_reale": 55.3,
+            "quota_equa": 1.81,
+            "lega": "soccer_portugal_primeira_liga"
+        },
+        {
+            "id_partita": "42c4e357e6ddcbfa0323f47bdd473cc4",
+            "data": "13/12 21:30",
+            "match": "FC Porto - CF Estrela",
+            "consiglio_algoritmo": "Vittoria FC Porto",
+            "probabilita_reale": 82.7,
+            "quota_equa": 1.21,
             "lega": "soccer_portugal_primeira_liga"
         }
     ]
