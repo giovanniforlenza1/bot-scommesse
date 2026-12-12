@@ -1,32 +1,16 @@
 {
-    "ultimo_aggiornamento": "12/12/2026 12:18",
+    "ultimo_aggiornamento": "12/12/2026 18:12",
     "squadre": {
-        "Cagliari": {
-            "prob_stimata": 32.1,
-            "ultimo_match": "12/12 15:00"
-        },
-        "Venezia": {
-            "prob_stimata": 37.9,
-            "ultimo_match": "12/12 15:00"
-        },
-        "Lecce": {
-            "prob_stimata": 33.5,
-            "ultimo_match": "12/12 18:00"
-        },
-        "Sassuolo": {
-            "prob_stimata": 37.3,
-            "ultimo_match": "12/12 18:00"
-        },
         "Como": {
-            "prob_stimata": 61.2,
+            "prob_stimata": 61.9,
             "ultimo_match": "12/12 20:45"
         },
         "Bologna": {
-            "prob_stimata": 15.7,
+            "prob_stimata": 15.1,
             "ultimo_match": "12/12 20:45"
         },
         "Lazio": {
-            "prob_stimata": 26.7,
+            "prob_stimata": 26.6,
             "ultimo_match": "13/12 12:30"
         },
         "Roma": {
@@ -42,7 +26,7 @@
             "ultimo_match": "13/12 15:00"
         },
         "Parma": {
-            "prob_stimata": 16.4,
+            "prob_stimata": 16.3,
             "ultimo_match": "13/12 18:00"
         },
         "Fiorentina": {
@@ -50,11 +34,11 @@
             "ultimo_match": "13/12 18:00"
         },
         "Napoli": {
-            "prob_stimata": 41.5,
+            "prob_stimata": 41.9,
             "ultimo_match": "13/12 20:45"
         },
         "Milan": {
-            "prob_stimata": 30.5,
+            "prob_stimata": 30.9,
             "ultimo_match": "13/12 20:45"
         },
         "Atalanta": {
@@ -66,7 +50,7 @@
             "ultimo_match": "14/12 18:30"
         },
         "Juventus": {
-            "prob_stimata": 69.8,
+            "prob_stimata": 69.9,
             "ultimo_match": "14/12 20:45"
         },
         "Monza": {
