@@ -7071,6 +7071,51 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "0b316362",
+            "modello": "omega",
+            "data_creazione": "12/12/2026",
+            "importo": 9.2,
+            "quota_totale": 1.48,
+            "ritorno_potenziale": 13.62,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "69e8360e54f526b39c6a48eb5082592d",
+                    "data": "14/12 20:45",
+                    "squadra_casa": "Juventus",
+                    "squadra_trasferta": "Monza",
+                    "pronostico": "Vittoria Juventus",
+                    "quota": 1.48,
+                    "bookmaker": "1xBet",
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "31b161d2",
+            "modello": "beta",
+            "data_creazione": "12/12/2026",
+            "importo": 6.2,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 9.8,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "f6f4ca507cfce97686f1805091e6e4d2",
+                    "data": "13/12 18:00",
+                    "squadra_casa": "Parma",
+                    "squadra_trasferta": "Fiorentina",
+                    "pronostico": "Over 8.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
