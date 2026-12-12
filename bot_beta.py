@@ -4,6 +4,7 @@ import os
 import uuid
 import math
 import html
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -25,10 +26,10 @@ MAPPA_CAMPIONATI_ESPN = {
 }
 
 BASELINE_LEGA = {
-    'soccer_italy_serie_a': (9.6, 4.6),
+    'soccer_italy_serie_a': (9.6, 4.5),
     'soccer_uefa_champs_league': (9.3, 3.9),
-    'soccer_uefa_europa_league': (9.6, 4.4),
-    'soccer_uefa_nations_league': (9.3, 4.2)
+    'soccer_uefa_europa_league': (9.5, 4.3),
+    'soccer_uefa_nations_league': (9.2, 4.1)
 }
 
 TRADUZIONI_SQUADRE = {
@@ -97,62 +98,63 @@ def normalizza_nome(nome):
         n = n.replace(f" {p}", "").replace(f"{p} ", "")
     return n.strip()
 
-def costruisci_storico_14_giorni_espn():
+def scarica_giorno_espn_beta(args):
+    lega_espn, d_str = args
+    ris = []
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lega_espn}/scoreboard?dates={d_str}"
+    try:
+        res = requests.get(url, timeout=4)
+        if res.status_code != 200:
+            return ris
+        for ev in res.json().get('events', []):
+            comp = ev.get('competitions', [{}])[0]
+            if not comp.get('status', {}).get('type', {}).get('completed', False):
+                continue
+            teams = comp.get('competitors', [])
+            if len(teams) < 2:
+                continue
+
+            dati_match = []
+            for t in teams:
+                nome_norm = normalizza_nome(t.get('team', {}).get('displayName', ''))
+                corners, cards = None, 0
+                ha_cards = False
+                for s in t.get('statistics', []):
+                    nome_s = str(s.get('name', '')).lower()
+                    val_str = str(s.get('displayValue', '0')).strip()
+                    val = int(float(val_str)) if val_str.replace('.', '', 1).isdigit() else 0
+                    if nome_s in ['woncorners', 'cornerkicks', 'corners']:
+                        corners = val
+                    elif nome_s in ['yellowcards', 'redcards']:
+                        cards += val
+                        ha_cards = True
+                dati_match.append({'nome': nome_norm, 'corners': corners, 'cards': cards if ha_cards else None})
+            ris.append(dati_match)
+    except:
+        pass
+    return ris
+
+def costruisci_storico_35_giorni_espn():
+    """Scansione parallela su 35 giorni reali (almeno 3-5 match per squadra)"""
     storico = {}
     fuso_italia = ZoneInfo("Europe/Rome")
     oggi = datetime.now(fuso_italia)
-    date_studio = [(oggi - timedelta(days=i)).strftime("%Y%m%d") for i in range(1, 15)]
+    tasks = [(lega, (oggi - timedelta(days=i)).strftime("%Y%m%d")) for lega in MAPPA_CAMPIONATI_ESPN.values() for i in range(1, 36)]
 
-    for _, lega_espn in MAPPA_CAMPIONATI_ESPN.items():
-        for d_str in date_studio:
-            url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lega_espn}/scoreboard?dates={d_str}"
-            try:
-                res = requests.get(url, timeout=4)
-                if res.status_code != 200:
-                    continue
-                for ev in res.json().get('events', []):
-                    comp = ev.get('competitions', [{}])[0]
-                    if not comp.get('status', {}).get('type', {}).get('completed', False):
-                        continue
-                    teams = comp.get('competitors', [])
-                    if len(teams) < 2:
-                        continue
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        for batch in ex.map(scarica_giorno_espn_beta, tasks):
+            for dati_match in batch:
+                t0, t1 = dati_match[0], dati_match[1]
+                if t0['corners'] is not None and t1['corners'] is not None:
+                    tot_c = t0['corners'] + t1['corners']
+                    storico.setdefault(t0['nome'], {'tot_corners': [], 'tot_cards': []})['tot_corners'].append(tot_c)
+                    storico.setdefault(t1['nome'], {'tot_corners': [], 'tot_cards': []})['tot_corners'].append(tot_c)
+                if t0['cards'] is not None and t1['cards'] is not None:
+                    tot_k = t0['cards'] + t1['cards']
+                    storico.setdefault(t0['nome'], {'tot_corners': [], 'tot_cards': []})['tot_cards'].append(tot_k)
+                    storico.setdefault(t1['nome'], {'tot_corners': [], 'tot_cards': []})['tot_cards'].append(tot_k)
 
-                    dati_match = []
-                    for t in teams:
-                        nome_norm = normalizza_nome(t.get('team', {}).get('displayName', ''))
-                        corners, cards = None, 0
-                        ha_cards = False
-                        for s in t.get('statistics', []):
-                            nome_s = str(s.get('name', '')).lower()
-                            val_str = str(s.get('displayValue', '0')).strip()
-                            val = int(float(val_str)) if val_str.replace('.', '', 1).isdigit() else 0
-                            if nome_s in ['woncorners', 'cornerkicks', 'corners']:
-                                corners = val
-                            elif nome_s in ['yellowcards', 'redcards']:
-                                cards += val
-                                ha_cards = True
-                        dati_match.append({'nome': nome_norm, 'corners': corners, 'cards': cards if ha_cards else None})
-
-                    t0, t1 = dati_match[0], dati_match[1]
-                    if t0['corners'] is not None and t1['corners'] is not None:
-                        tot_c = t0['corners'] + t1['corners']
-                        storico.setdefault(t0['nome'], {'tot_corners': [], 'fatti_corners': [], 'tot_cards': []})
-                        storico.setdefault(t1['nome'], {'tot_corners': [], 'fatti_corners': [], 'tot_cards': []})
-                        storico[t0['nome']]['tot_corners'].append(tot_c)
-                        storico[t0['nome']]['fatti_corners'].append(t0['corners'])
-                        storico[t1['nome']]['tot_corners'].append(tot_c)
-                        storico[t1['nome']]['fatti_corners'].append(t1['corners'])
-
-                    if t0['cards'] is not None and t1['cards'] is not None:
-                        tot_k = t0['cards'] + t1['cards']
-                        storico.setdefault(t0['nome'], {'tot_corners': [], 'fatti_corners': [], 'tot_cards': []})
-                        storico.setdefault(t1['nome'], {'tot_corners': [], 'fatti_corners': [], 'tot_cards': []})
-                        storico[t0['nome']]['tot_cards'].append(tot_k)
-                        storico[t1['nome']]['tot_cards'].append(tot_k)
-            except:
-                continue
-    print(f"[BETA 2.0] Squadre analizzate nello storico ESPN (14gg): {len(storico)}")
+    print(f"[BETA 3.0] Squadre analizzate nello storico ESPN (35gg): {len(storico)}")
     return storico
 
 def cerca_stat_squadra(storico, squadra_ita):
@@ -164,14 +166,29 @@ def cerca_stat_squadra(storico, squadra_ita):
             return dati
     return None
 
-def prob_poisson_over(lmbda, linea):
+def prob_negbin_under(mu, linea, phi=1.35):
+    """Binomiale Negativa (modella la sovradispersione reale di angoli/cartellini meglio della Poisson pura)"""
     soglia = int(math.floor(linea))
-    prob_under = sum((math.exp(-lmbda) * (lmbda**k)) / math.factorial(k) for k in range(soglia + 1))
-    return 1.0 - prob_under
+    if mu <= 0:
+        return 1.0
+    r = mu / (phi - 1.0)
+    p = 1.0 / phi
+    tot = 0.0
+    for k in range(soglia + 1):
+        log_pmf = math.lgamma(k + r) - math.lgamma(k + 1) - math.lgamma(r) + r * math.log(p) + k * math.log(1.0 - p)
+        tot += math.exp(log_pmf)
+    return min(1.0, max(0.0, tot))
 
-def prob_poisson_under(lmbda, linea):
-    soglia = int(math.floor(linea))
-    return sum((math.exp(-lmbda) * (lmbda**k)) / math.factorial(k) for k in range(soglia + 1))
+def prob_negbin_over(mu, linea, phi=1.35):
+    return 1.0 - prob_negbin_under(mu, linea, phi)
+
+def media_bayesiana(lista_valori, baseline, k_shrink=3.0):
+    n = len(lista_valori)
+    if n == 0:
+        return baseline
+    media_campione = sum(lista_valori) / n
+    w = n / (n + k_shrink)
+    return (w * media_campione) + ((1.0 - w) * baseline)
 
 def carica_database_principale():
     if os.path.exists('database.json'):
@@ -182,6 +199,15 @@ def carica_database_principale():
 def salva_database_principale(db):
     with open('database.json', 'w', encoding='utf-8') as f:
         json.dump(db, f, indent=4, ensure_ascii=False)
+
+def calcola_cassa_modello(db, modello):
+    cassa = float(db.get('capitale_iniziale', 200.0))
+    for s in db.get('schedine', []):
+        if str(s.get('modello', '')).lower() == modello and s.get('stato_schedina') in ['vinta', 'persa']:
+            imp = float(s.get('importo', 10.0))
+            rit = float(s.get('ritorno_potenziale', 0.0))
+            cassa += (rit - imp) if s['stato_schedina'] == 'vinta' else -imp
+    return max(100.0, min(400.0, cassa))
 
 def ottieni_partite_gia_giocate(db, modello_target):
     id_giocati = set()
@@ -215,7 +241,7 @@ def esegui_beta():
         return
 
     id_gia_giocati, match_gia_giocati = ottieni_partite_gia_giocate(db_principale, 'beta')
-    storico_espn = costruisci_storico_14_giorni_espn()
+    storico_espn = costruisci_storico_35_giorni_espn()
     candidati_beta = []
 
     for camp in campionati:
@@ -224,7 +250,7 @@ def esegui_beta():
         if not partite:
             continue
 
-        base_c_lega, base_k_lega = BASELINE_LEGA.get(camp, (9.6, 4.2))
+        base_c_lega, base_k_lega = BASELINE_LEGA.get(camp, (9.5, 4.3))
 
         for p in partite:
             data_ita = datetime.strptime(p['commence_time'], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=ZoneInfo("UTC")).astimezone(fuso_italia)
@@ -260,90 +286,86 @@ def esegui_beta():
             st_casa = cerca_stat_squadra(storico_espn, casa_ita)
             st_trasf = cerca_stat_squadra(storico_espn, trasf_ita)
 
-            ha_c_casa = bool(st_casa and st_casa['tot_corners'])
-            ha_c_trasf = bool(st_trasf and st_trasf['tot_corners'])
-            c_casa = (sum(st_casa['tot_corners']) / len(st_casa['tot_corners'])) if ha_c_casa else base_c_lega
-            c_trasf = (sum(st_trasf['tot_corners']) / len(st_trasf['tot_corners'])) if ha_c_trasf else base_c_lega
-
-            peso_storico_c = 0.75 if (ha_c_casa and ha_c_trasf) else (0.45 if (ha_c_casa or ha_c_trasf) else 0.15)
-            lambda_c = (peso_storico_c * ((c_casa + c_trasf) / 2.0)) + ((1.0 - peso_storico_c) * base_c_lega)
-
-            if fav_q <= 1.45 and diff_quote >= 2.6:
-                lambda_c += 0.85
-            elif diff_quote <= 0.65 and 'uefa' in camp:
-                lambda_c -= 0.70
-
-            bonus_affidabilita_c = 0.03 if (ha_c_casa and ha_c_trasf) else 0.0
-
             opzioni_match = []
 
-            p_o85 = prob_poisson_over(lambda_c, 8.5)
-            opzioni_match.append(("Over 8.5 Calci d'Angolo", 1.58, p_o85, (p_o85 * 1.58) - 1.0 + bonus_affidabilita_c))
+            # 1. ANGOLI: richiede ALMENO 3 partite reali negli ultimi 35gg per ENTRAMBE le squadre
+            if st_casa and st_trasf and len(st_casa['tot_corners']) >= 3 and len(st_trasf['tot_corners']) >= 3:
+                c_casa = media_bayesiana(st_casa['tot_corners'], base_c_lega, k_shrink=3.0)
+                c_trasf = media_bayesiana(st_trasf['tot_corners'], base_c_lega, k_shrink=3.0)
+                mu_c = (c_casa + c_trasf) / 2.0
 
-            if lambda_c >= 10.6:
-                p_o95 = prob_poisson_over(lambda_c, 9.5)
-                opzioni_match.append(("Over 9.5 Calci d'Angolo", 1.80, p_o95, (p_o95 * 1.80) - 1.0 + bonus_affidabilita_c))
+                if fav_q <= 1.42 and diff_quote >= 2.8:
+                    mu_c += 0.55
+                elif diff_quote <= 0.65 and 'uefa' in camp:
+                    mu_c -= 0.45
 
-            if lambda_c <= 9.3:
-                p_u105 = prob_poisson_under(lambda_c, 10.5)
-                opzioni_match.append(("Under 10.5 Calci d'Angolo", 1.57, p_u105, (p_u105 * 1.57) - 1.0 + bonus_affidabilita_c))
+                for nome_p, tipo, linea, q_rif in [
+                    ("Over 8.5 Calci d'Angolo", "O", 8.5, 1.58),
+                    ("Over 9.5 Calci d'Angolo", "O", 9.5, 1.80),
+                    ("Under 10.5 Calci d'Angolo", "U", 10.5, 1.58),
+                    ("Under 9.5 Calci d'Angolo", "U", 9.5, 1.75)
+                ]:
+                    prob = prob_negbin_over(mu_c, linea, 1.35) if tipo == "O" else prob_negbin_under(mu_c, linea, 1.35)
+                    break_even = 1.0 / q_rif
+                    edge = (prob * q_rif) - 1.0
+                    # Soglia rigida: almeno +5% sopra il break-even reale!
+                    if prob >= (break_even + 0.05) and edge >= 0.075:
+                        opzioni_match.append((nome_p, q_rif, prob, edge))
 
-            if lambda_c <= 8.5:
-                p_u95 = prob_poisson_under(lambda_c, 9.5)
-                opzioni_match.append(("Under 9.5 Calci d'Angolo", 1.75, p_u95, (p_u95 * 1.75) - 1.0 + bonus_affidabilita_c))
+            # 2. CARTELLINI: richiede ALMENO 3 partite reali negli ultimi 35gg per ENTRAMBE le squadre
+            if st_casa and st_trasf and len(st_casa['tot_cards']) >= 3 and len(st_trasf['tot_cards']) >= 3:
+                k_casa = media_bayesiana(st_casa['tot_cards'], base_k_lega, k_shrink=3.0)
+                k_trasf = media_bayesiana(st_trasf['tot_cards'], base_k_lega, k_shrink=3.0)
+                mu_k = (k_casa + k_trasf) / 2.0
 
-            ha_k_casa = bool(st_casa and st_casa['tot_cards'])
-            ha_k_trasf = bool(st_trasf and st_trasf['tot_cards'])
-            k_casa = (sum(st_casa['tot_cards']) / len(st_casa['tot_cards'])) if ha_k_casa else base_k_lega
-            k_trasf = (sum(st_trasf['tot_cards']) / len(st_trasf['tot_cards'])) if ha_k_trasf else base_k_lega
+                if diff_quote <= 0.75:
+                    mu_k += 0.35
+                elif fav_q <= 1.30:
+                    mu_k -= 0.40
 
-            peso_storico_k = 0.70 if (ha_k_casa and ha_k_trasf) else (0.40 if (ha_k_casa or ha_k_trasf) else 0.15)
-            lambda_k = (peso_storico_k * ((k_casa + k_trasf) / 2.0)) + ((1.0 - peso_storico_k) * base_k_lega)
+                for nome_p, tipo, linea, q_rif in [
+                    ("Over 3.5 Cartellini Totali", "O", 3.5, 1.60),
+                    ("Under 4.5 Cartellini Totali", "U", 4.5, 1.58)
+                ]:
+                    prob = prob_negbin_over(mu_k, linea, 1.30) if tipo == "O" else prob_negbin_under(mu_k, linea, 1.30)
+                    break_even = 1.0 / q_rif
+                    edge = (prob * q_rif) - 1.0
+                    if prob >= (break_even + 0.05) and edge >= 0.075:
+                        opzioni_match.append((nome_p, q_rif, prob, edge))
 
-            if diff_quote <= 0.80:
-                lambda_k += 0.55
-            elif fav_q <= 1.32:
-                lambda_k -= 0.65
-
-            bonus_affidabilita_k = 0.03 if (ha_k_casa and ha_k_trasf) else 0.0
-
-            if lambda_k >= 4.3:
-                p_o35k = prob_poisson_over(lambda_k, 3.5)
-                opzioni_match.append(("Over 3.5 Cartellini Totali", 1.60, p_o35k, (p_o35k * 1.60) - 1.0 + bonus_affidabilita_k))
-
-            if lambda_k <= 3.9:
-                p_u45k = prob_poisson_under(lambda_k, 4.5)
-                opzioni_match.append(("Under 4.5 Cartellini Totali", 1.57, p_u45k, (p_u45k * 1.57) - 1.0 + bonus_affidabilita_k))
+            if not opzioni_match:
+                continue
 
             opzioni_match.sort(key=lambda x: -x[3])
             best_pick, best_q, best_prob, best_edge = opzioni_match[0]
 
-            if best_prob >= 0.60:
-                candidati_beta.append({
-                    'id_partita': p['id'],
-                    'data': data_ita.strftime("%d/%m %H:%M"),
-                    'giorni_attesa': giorni_attesa,
-                    'lega': camp,
-                    'squadra_casa': casa_ita,
-                    'squadra_trasferta': trasf_ita,
-                    'pronostico': best_pick,
-                    'quota': best_q,
-                    'prob': best_prob,
-                    'edge': best_edge
-                })
+            candidati_beta.append({
+                'id_partita': p['id'],
+                'data': data_ita.strftime("%d/%m %H:%M"),
+                'giorni_attesa': giorni_attesa,
+                'lega': camp,
+                'squadra_casa': casa_ita,
+                'squadra_trasferta': trasf_ita,
+                'pronostico': best_pick,
+                'quota': best_q,
+                'prob': best_prob,
+                'edge': best_edge
+            })
 
     if not candidati_beta:
-        print("[BETA 2.0] Nessuna partita disponibile in Serie A / Coppe UEFA nei prossimi 3 giorni.")
+        print("[BETA 3.0 NO-BET] Nessun mismatch statistico netto (Prob >= Break-Even + 5% su campione >= 3 match). Cassa protetta!")
         return
 
     candidati_beta.sort(key=lambda x: (1 if x['giorni_attesa'] > 1 else 0, priorita_lega(x['lega']), -x['edge']))
     miglior_operazione = candidati_beta[0]
-    p_win = min(0.82, max(0.62, miglior_operazione['prob']))
+    p_win = miglior_operazione['prob']
     q_scelta = miglior_operazione['quota']
 
+    cassa_beta = calcola_cassa_modello(db_principale, 'beta')
     b = q_scelta - 1.0
-    kelly_puro = max(0.05, ((b * p_win) - (1.0 - p_win)) / b)
-    stake_kelly = round(max(8.5, min(12.0, 200.0 * kelly_puro * 0.40)), 1)
+    kelly_puro = max(0.0, ((b * p_win) - (1.0 - p_win)) / b)
+    # Stake conservativo su mercati ad alta varianza (2% - 3.75% della cassa)
+    stake_kelly = round(cassa_beta * max(0.02, min(0.0375, kelly_puro * 0.20)), 1)
 
     partita_reale = [{
         'id_partita': miglior_operazione['id_partita'],
@@ -368,19 +390,19 @@ def esegui_beta():
         'partite': partita_reale
     })
     salva_database_principale(db_principale)
-    print(f"BETA 2.0 SALVATO: {miglior_operazione['squadra_casa']} - {miglior_operazione['squadra_trasferta']} -> {miglior_operazione['pronostico']} (@{q_scelta}) | Stake: {stake_kelly}€")
+    print(f"BETA 3.0 SALVATO: {miglior_operazione['squadra_casa']} - {miglior_operazione['squadra_trasferta']} -> {miglior_operazione['pronostico']} (@{q_scelta}) | Prob {round(p_win*100,1)}% | Stake {stake_kelly}€")
 
     c_casa = html.escape(miglior_operazione['squadra_casa'])
     c_trasf = html.escape(miglior_operazione['squadra_trasferta'])
     c_pron = html.escape(miglior_operazione['pronostico'])
 
-    msg = "<b>⚡ MODELLO BETA 2.0 | POISSON BIDIREZIONALE</b>\n\n"
+    msg = "<b>⚡ MODELLO BETA 3.0 | SELETTIVO NEG-BIN</b>\n\n"
     msg += f"⚽ <b>{miglior_operazione['data']} | {c_casa} - {c_trasf}</b>\n"
     msg += f"🎯 <b>Singola ad Alta Confidenza</b>: {c_pron}\n"
     msg += f"📊 <b>Quota di Riferimento</b>: @{q_scelta}\n"
-    msg += f"📈 <b>Probabilità Stimata</b>: {round(p_win * 100, 1)}%\n"
+    msg += f"📈 <b>Probabilità Reale (35gg)</b>: {round(p_win * 100, 1)}%\n"
     msg += f"💰 <b>Stake Kelly Protetto</b>: {stake_kelly}€\n\n"
-    msg += "<b>#ModelloBeta #Poisson #SmartBankroll</b>"
+    msg += "<b>#ModelloBeta #StatisticaReale #SmartBankroll</b>"
 
     try:
         requests.post(f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage", json={"chat_id": CHAT_ID, "text": msg, "parse_mode": "HTML"}, timeout=10)
