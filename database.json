@@ -6933,8 +6933,8 @@
                     "pronostico": "Over 1.5 Gol",
                     "quota": 1.28,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "2-3"
                 },
                 {
                     "id_partita": "6e75fd0183488ce2a880e4f6d750f38a",
@@ -6967,7 +6967,7 @@
             "importo": 12.0,
             "quota_totale": 1.58,
             "ritorno_potenziale": 18.96,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "1b63a3566be0565c98f62582f98a34e3",
@@ -6977,8 +6977,8 @@
                     "pronostico": "Over 8.5 Calci d'Angolo",
                     "quota": 1.58,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "12 Angoli"
                 }
             ]
         },
