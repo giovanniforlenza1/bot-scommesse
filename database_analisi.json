@@ -1,39 +1,15 @@
 {
-    "ultimo_aggiornamento": "13/12/2026 17:29",
+    "ultimo_aggiornamento": "14/12/2026 18:52",
     "analisi": [
-        {
-            "id_partita": "f6f4ca507cfce97686f1805091e6e4d2",
-            "data": "13/12 18:00",
-            "match": "Parma - Fiorentina",
-            "consiglio_algoritmo": "Vittoria Fiorentina",
-            "probabilita_reale": 57.44,
-            "quota_equa": 1.741,
-            "prob_casa": 0.1753,
-            "prob_trasferta": 0.5744,
-            "fonte_sharp": true,
-            "lega": "soccer_italy_serie_a"
-        },
-        {
-            "id_partita": "782e788027c3b83404872cc28710d661",
-            "data": "14/12 18:30",
-            "match": "Atalanta - Genoa",
-            "consiglio_algoritmo": "Vittoria Atalanta",
-            "probabilita_reale": 53.88,
-            "quota_equa": 1.856,
-            "prob_casa": 0.5388,
-            "prob_trasferta": 0.2191,
-            "fonte_sharp": true,
-            "lega": "soccer_italy_serie_a"
-        },
         {
             "id_partita": "69e8360e54f526b39c6a48eb5082592d",
             "data": "14/12 20:45",
             "match": "Juventus - Monza",
             "consiglio_algoritmo": "Vittoria Juventus",
-            "probabilita_reale": 70.43,
-            "quota_equa": 1.42,
-            "prob_casa": 0.7043,
-            "prob_trasferta": 0.1154,
+            "probabilita_reale": 70.53,
+            "quota_equa": 1.418,
+            "prob_casa": 0.7053,
+            "prob_trasferta": 0.1079,
             "fonte_sharp": true,
             "lega": "soccer_italy_serie_a"
         }

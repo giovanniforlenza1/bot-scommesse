@@ -1,36 +1,12 @@
 {
-    "ultimo_aggiornamento": "13/12/2026 17:29",
+    "ultimo_aggiornamento": "14/12/2026 18:52",
     "squadre": {
-        "Parma": {
-            "prob_stimata": 17.5,
-            "ultimo_match": "13/12 18:00"
-        },
-        "Fiorentina": {
-            "prob_stimata": 57.4,
-            "ultimo_match": "13/12 18:00"
-        },
-        "Napoli": {
-            "prob_stimata": 43.6,
-            "ultimo_match": "13/12 20:45"
-        },
-        "Milan": {
-            "prob_stimata": 28.5,
-            "ultimo_match": "13/12 20:45"
-        },
-        "Atalanta": {
-            "prob_stimata": 53.9,
-            "ultimo_match": "14/12 18:30"
-        },
-        "Genoa": {
-            "prob_stimata": 21.9,
-            "ultimo_match": "14/12 18:30"
-        },
         "Juventus": {
-            "prob_stimata": 70.4,
+            "prob_stimata": 70.5,
             "ultimo_match": "14/12 20:45"
         },
         "Monza": {
-            "prob_stimata": 11.5,
+            "prob_stimata": 10.8,
             "ultimo_match": "14/12 20:45"
         }
     }
