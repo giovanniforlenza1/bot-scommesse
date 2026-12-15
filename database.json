@@ -7079,7 +7079,7 @@
             "importo": 9.2,
             "quota_totale": 1.48,
             "ritorno_potenziale": 13.62,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "69e8360e54f526b39c6a48eb5082592d",
@@ -7090,8 +7090,8 @@
                     "quota": 1.48,
                     "bookmaker": "1xBet",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "1-2"
                 }
             ]
         },
