@@ -1,17 +1,4 @@
 {
-    "ultimo_aggiornamento": "14/12/2026 18:52",
-    "analisi": [
-        {
-            "id_partita": "69e8360e54f526b39c6a48eb5082592d",
-            "data": "14/12 20:45",
-            "match": "Juventus - Monza",
-            "consiglio_algoritmo": "Vittoria Juventus",
-            "probabilita_reale": 70.53,
-            "quota_equa": 1.418,
-            "prob_casa": 0.7053,
-            "prob_trasferta": 0.1079,
-            "fonte_sharp": true,
-            "lega": "soccer_italy_serie_a"
-        }
-    ]
+    "ultimo_aggiornamento": "15/12/2026 22:59",
+    "analisi": []
 }

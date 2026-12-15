@@ -1,13 +1,21 @@
 {
-    "ultimo_aggiornamento": "14/12/2026 18:52",
+    "ultimo_aggiornamento": "15/12/2026 22:59",
     "squadre": {
-        "Juventus": {
-            "prob_stimata": 70.5,
-            "ultimo_match": "14/12 20:45"
+        "Frosinone": {
+            "prob_stimata": 33.0,
+            "ultimo_match": "18/12 18:30"
         },
-        "Monza": {
-            "prob_stimata": 10.8,
-            "ultimo_match": "14/12 20:45"
+        "Lazio": {
+            "prob_stimata": 42.6,
+            "ultimo_match": "18/12 18:30"
+        },
+        "Lecce": {
+            "prob_stimata": 9.4,
+            "ultimo_match": "18/12 20:45"
+        },
+        "Inter": {
+            "prob_stimata": 76.5,
+            "ultimo_match": "18/12 20:45"
         }
     }
 }

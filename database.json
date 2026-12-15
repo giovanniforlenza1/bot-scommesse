@@ -7116,6 +7116,28 @@
                     "risultato_reale": "7 Angoli"
                 }
             ]
+        },
+        {
+            "id": "aa17d71b",
+            "modello": "beta",
+            "data_creazione": "15/12/2026",
+            "importo": 5.5,
+            "quota_totale": 1.8,
+            "ritorno_potenziale": 9.9,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "2d1953b6e59e78fc4fa48b33501f0ed4",
+                    "data": "18/12 20:45",
+                    "squadra_casa": "Lecce",
+                    "squadra_trasferta": "Inter",
+                    "pronostico": "Over 9.5 Calci d'Angolo",
+                    "quota": 1.8,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
