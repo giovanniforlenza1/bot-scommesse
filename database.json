@@ -7138,6 +7138,28 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "0e39e7c8",
+            "modello": "beta",
+            "data_creazione": "16/12/2026",
+            "importo": 5.5,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 8.69,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "a59c135ff20f24b122d68dc19653f8b5",
+                    "data": "18/12 18:30",
+                    "squadra_casa": "Frosinone",
+                    "squadra_trasferta": "Lazio",
+                    "pronostico": "Over 8.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
