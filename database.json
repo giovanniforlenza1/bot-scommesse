@@ -7160,6 +7160,28 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "422a814a",
+            "modello": "beta",
+            "data_creazione": "17/12/2026",
+            "importo": 5.5,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 8.69,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "63ec986b44f57f7b3ac8236fcb1f5436",
+                    "data": "19/12 18:00",
+                    "squadra_casa": "Milan",
+                    "squadra_trasferta": "Como",
+                    "pronostico": "Under 10.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }

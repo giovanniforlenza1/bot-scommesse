@@ -1,12 +1,12 @@
 {
-    "ultimo_aggiornamento": "16/12/2026 14:39",
+    "ultimo_aggiornamento": "17/12/2026 09:44",
     "squadre": {
         "Frosinone": {
-            "prob_stimata": 32.1,
+            "prob_stimata": 32.0,
             "ultimo_match": "18/12 18:30"
         },
         "Lazio": {
-            "prob_stimata": 43.8,
+            "prob_stimata": 44.2,
             "ultimo_match": "18/12 18:30"
         },
         "Lecce": {
@@ -14,8 +14,32 @@
             "ultimo_match": "18/12 20:45"
         },
         "Inter": {
-            "prob_stimata": 76.5,
+            "prob_stimata": 76.6,
             "ultimo_match": "18/12 20:45"
+        },
+        "Sassuolo": {
+            "prob_stimata": 53.0,
+            "ultimo_match": "19/12 15:00"
+        },
+        "Parma": {
+            "prob_stimata": 22.0,
+            "ultimo_match": "19/12 15:00"
+        },
+        "Milan": {
+            "prob_stimata": 37.1,
+            "ultimo_match": "19/12 18:00"
+        },
+        "Como": {
+            "prob_stimata": 36.1,
+            "ultimo_match": "19/12 18:00"
+        },
+        "Roma": {
+            "prob_stimata": 49.7,
+            "ultimo_match": "19/12 20:45"
+        },
+        "Juventus": {
+            "prob_stimata": 23.5,
+            "ultimo_match": "19/12 20:45"
         }
     }
 }

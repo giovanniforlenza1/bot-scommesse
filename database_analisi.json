@@ -1,4 +1,29 @@
 {
-    "ultimo_aggiornamento": "16/12/2026 14:39",
-    "analisi": []
+    "ultimo_aggiornamento": "17/12/2026 09:44",
+    "analisi": [
+        {
+            "id_partita": "b857ec611e5bcede079ed808e01ddc22",
+            "data": "19/12 15:00",
+            "match": "Sassuolo - Parma",
+            "consiglio_algoritmo": "Vittoria Sassuolo",
+            "probabilita_reale": 53.02,
+            "quota_equa": 1.886,
+            "prob_casa": 0.5302,
+            "prob_trasferta": 0.2195,
+            "fonte_sharp": true,
+            "lega": "soccer_italy_serie_a"
+        },
+        {
+            "id_partita": "609b2e14389497dc5d19d823b8afba64",
+            "data": "19/12 20:45",
+            "match": "Roma - Juventus",
+            "consiglio_algoritmo": "Vittoria Roma",
+            "probabilita_reale": 49.68,
+            "quota_equa": 2.013,
+            "prob_casa": 0.4968,
+            "prob_trasferta": 0.235,
+            "fonte_sharp": true,
+            "lega": "soccer_italy_serie_a"
+        }
+    ]
 }
