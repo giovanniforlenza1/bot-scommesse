@@ -7146,7 +7146,7 @@
             "importo": 5.5,
             "quota_totale": 1.58,
             "ritorno_potenziale": 8.69,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "a59c135ff20f24b122d68dc19653f8b5",
@@ -7156,8 +7156,8 @@
                     "pronostico": "Over 8.5 Calci d'Angolo",
                     "quota": 1.58,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "9 Angoli"
                 }
             ]
         },
