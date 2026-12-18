@@ -7182,6 +7182,62 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "a283de1f",
+            "modello": "alpha",
+            "data_creazione": "18/12/2026",
+            "importo": 7.0,
+            "quota_totale": 2.35,
+            "ritorno_potenziale": 16.45,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "2d1953b6e59e78fc4fa48b33501f0ed4",
+                    "data": "18/12 20:45",
+                    "squadra_casa": "Lecce",
+                    "squadra_trasferta": "Inter",
+                    "pronostico": "Vittoria Inter",
+                    "quota": 1.33,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "552b63b2a82982737926242c050629ef",
+                    "data": "20/12 20:45",
+                    "squadra_casa": "Atalanta",
+                    "squadra_trasferta": "Napoli",
+                    "pronostico": "Under 3.5 Gol",
+                    "quota": 1.77,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "0d25dd95",
+            "modello": "beta",
+            "data_creazione": "18/12/2026",
+            "importo": 5.4,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 8.53,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "3696f180e157affafd42bcf81e2e1f5f",
+                    "data": "20/12 15:00",
+                    "squadra_casa": "Venezia",
+                    "squadra_trasferta": "Monza",
+                    "pronostico": "Under 10.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }

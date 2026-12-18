@@ -1,12 +1,12 @@
 {
-    "ultimo_aggiornamento": "17/12/2026 09:44",
+    "ultimo_aggiornamento": "18/12/2026 09:39",
     "squadre": {
         "Frosinone": {
-            "prob_stimata": 32.0,
+            "prob_stimata": 29.8,
             "ultimo_match": "18/12 18:30"
         },
         "Lazio": {
-            "prob_stimata": 44.2,
+            "prob_stimata": 46.3,
             "ultimo_match": "18/12 18:30"
         },
         "Lecce": {
@@ -14,23 +14,23 @@
             "ultimo_match": "18/12 20:45"
         },
         "Inter": {
-            "prob_stimata": 76.6,
+            "prob_stimata": 75.4,
             "ultimo_match": "18/12 20:45"
         },
         "Sassuolo": {
-            "prob_stimata": 53.0,
+            "prob_stimata": 51.0,
             "ultimo_match": "19/12 15:00"
         },
         "Parma": {
-            "prob_stimata": 22.0,
+            "prob_stimata": 23.3,
             "ultimo_match": "19/12 15:00"
         },
         "Milan": {
-            "prob_stimata": 37.1,
+            "prob_stimata": 37.0,
             "ultimo_match": "19/12 18:00"
         },
         "Como": {
-            "prob_stimata": 36.1,
+            "prob_stimata": 35.9,
             "ultimo_match": "19/12 18:00"
         },
         "Roma": {
@@ -38,8 +38,48 @@
             "ultimo_match": "19/12 20:45"
         },
         "Juventus": {
-            "prob_stimata": 23.5,
+            "prob_stimata": 23.6,
             "ultimo_match": "19/12 20:45"
+        },
+        "Fiorentina": {
+            "prob_stimata": 42.6,
+            "ultimo_match": "20/12 12:30"
+        },
+        "Bologna": {
+            "prob_stimata": 29.0,
+            "ultimo_match": "20/12 12:30"
+        },
+        "Torino": {
+            "prob_stimata": 47.2,
+            "ultimo_match": "20/12 15:00"
+        },
+        "Cagliari": {
+            "prob_stimata": 22.8,
+            "ultimo_match": "20/12 15:00"
+        },
+        "Venezia": {
+            "prob_stimata": 41.7,
+            "ultimo_match": "20/12 15:00"
+        },
+        "Monza": {
+            "prob_stimata": 30.0,
+            "ultimo_match": "20/12 15:00"
+        },
+        "Genoa": {
+            "prob_stimata": 41.5,
+            "ultimo_match": "20/12 18:00"
+        },
+        "Udinese": {
+            "prob_stimata": 26.9,
+            "ultimo_match": "20/12 18:00"
+        },
+        "Atalanta": {
+            "prob_stimata": 37.7,
+            "ultimo_match": "20/12 20:45"
+        },
+        "Napoli": {
+            "prob_stimata": 38.2,
+            "ultimo_match": "20/12 20:45"
         }
     }
 }
