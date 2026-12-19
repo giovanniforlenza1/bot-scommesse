@@ -7168,7 +7168,7 @@
             "importo": 5.5,
             "quota_totale": 1.58,
             "ritorno_potenziale": 8.69,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "partite": [
                 {
                     "id_partita": "63ec986b44f57f7b3ac8236fcb1f5436",
@@ -7178,8 +7178,8 @@
                     "pronostico": "Under 10.5 Calci d'Angolo",
                     "quota": 1.58,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "12 Angoli"
                 }
             ]
         },
