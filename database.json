@@ -7238,6 +7238,29 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "ad99fe43",
+            "modello": "omega",
+            "data_creazione": "19/12/2026",
+            "importo": 9.2,
+            "quota_totale": 2.11,
+            "ritorno_potenziale": 19.41,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "e00b62b544ba4129ded230c9b0070d16",
+                    "data": "20/12 15:00",
+                    "squadra_casa": "Torino",
+                    "squadra_trasferta": "Cagliari",
+                    "pronostico": "Vittoria Torino",
+                    "quota": 2.11,
+                    "bookmaker": "1xBet",
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
