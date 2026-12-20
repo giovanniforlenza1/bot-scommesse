@@ -7224,7 +7224,7 @@
             "importo": 5.4,
             "quota_totale": 1.58,
             "ritorno_potenziale": 8.53,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "3696f180e157affafd42bcf81e2e1f5f",
@@ -7234,8 +7234,8 @@
                     "pronostico": "Under 10.5 Calci d'Angolo",
                     "quota": 1.58,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "5 Angoli"
                 }
             ]
         },
@@ -7246,7 +7246,7 @@
             "importo": 9.2,
             "quota_totale": 2.11,
             "ritorno_potenziale": 19.41,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "vinta",
             "partite": [
                 {
                     "id_partita": "e00b62b544ba4129ded230c9b0070d16",
@@ -7257,8 +7257,8 @@
                     "quota": 2.11,
                     "bookmaker": "1xBet",
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "vinta",
+                    "risultato_reale": "1-0"
                 }
             ]
         }
