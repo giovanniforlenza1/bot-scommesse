@@ -1,27 +1,15 @@
 {
-    "ultimo_aggiornamento": "19/12/2026 09:21",
+    "ultimo_aggiornamento": "20/12/2026 09:37",
     "analisi": [
         {
-            "id_partita": "b857ec611e5bcede079ed808e01ddc22",
-            "data": "19/12 15:00",
-            "match": "Sassuolo - Parma",
-            "consiglio_algoritmo": "Vittoria Sassuolo",
-            "probabilita_reale": 53.61,
-            "quota_equa": 1.865,
-            "prob_casa": 0.5361,
-            "prob_trasferta": 0.2039,
-            "fonte_sharp": true,
-            "lega": "soccer_italy_serie_a"
-        },
-        {
-            "id_partita": "609b2e14389497dc5d19d823b8afba64",
-            "data": "19/12 20:45",
-            "match": "Roma - Juventus",
-            "consiglio_algoritmo": "Vittoria Roma",
-            "probabilita_reale": 48.2,
-            "quota_equa": 2.075,
-            "prob_casa": 0.482,
-            "prob_trasferta": 0.2547,
+            "id_partita": "14c4687a6704cdfd2e1fbec6e1830d9d",
+            "data": "20/12 12:30",
+            "match": "Fiorentina - Bologna",
+            "consiglio_algoritmo": "Vittoria Fiorentina",
+            "probabilita_reale": 45.08,
+            "quota_equa": 2.218,
+            "prob_casa": 0.4508,
+            "prob_trasferta": 0.2626,
             "fonte_sharp": true,
             "lega": "soccer_italy_serie_a"
         },
@@ -30,10 +18,10 @@
             "data": "20/12 15:00",
             "match": "Torino - Cagliari",
             "consiglio_algoritmo": "Vittoria Torino",
-            "probabilita_reale": 48.5,
-            "quota_equa": 2.062,
-            "prob_casa": 0.485,
-            "prob_trasferta": 0.2197,
+            "probabilita_reale": 46.58,
+            "quota_equa": 2.147,
+            "prob_casa": 0.4658,
+            "prob_trasferta": 0.2362,
             "fonte_sharp": true,
             "lega": "soccer_italy_serie_a"
         }
