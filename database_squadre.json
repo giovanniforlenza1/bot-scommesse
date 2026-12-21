@@ -1,45 +1,4 @@
 {
-    "ultimo_aggiornamento": "20/12/2026 09:37",
-    "squadre": {
-        "Fiorentina": {
-            "prob_stimata": 45.1,
-            "ultimo_match": "20/12 12:30"
-        },
-        "Bologna": {
-            "prob_stimata": 26.3,
-            "ultimo_match": "20/12 12:30"
-        },
-        "Torino": {
-            "prob_stimata": 46.6,
-            "ultimo_match": "20/12 15:00"
-        },
-        "Cagliari": {
-            "prob_stimata": 23.6,
-            "ultimo_match": "20/12 15:00"
-        },
-        "Venezia": {
-            "prob_stimata": 39.7,
-            "ultimo_match": "20/12 15:00"
-        },
-        "Monza": {
-            "prob_stimata": 31.2,
-            "ultimo_match": "20/12 15:00"
-        },
-        "Genoa": {
-            "prob_stimata": 43.6,
-            "ultimo_match": "20/12 18:00"
-        },
-        "Udinese": {
-            "prob_stimata": 25.8,
-            "ultimo_match": "20/12 18:00"
-        },
-        "Atalanta": {
-            "prob_stimata": 39.7,
-            "ultimo_match": "20/12 20:45"
-        },
-        "Napoli": {
-            "prob_stimata": 35.7,
-            "ultimo_match": "20/12 20:45"
-        }
-    }
+    "ultimo_aggiornamento": "21/12/2026 10:26",
+    "squadre": {}
 }

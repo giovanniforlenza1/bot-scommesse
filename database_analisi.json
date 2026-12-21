@@ -1,29 +1,4 @@
 {
-    "ultimo_aggiornamento": "20/12/2026 09:37",
-    "analisi": [
-        {
-            "id_partita": "14c4687a6704cdfd2e1fbec6e1830d9d",
-            "data": "20/12 12:30",
-            "match": "Fiorentina - Bologna",
-            "consiglio_algoritmo": "Vittoria Fiorentina",
-            "probabilita_reale": 45.08,
-            "quota_equa": 2.218,
-            "prob_casa": 0.4508,
-            "prob_trasferta": 0.2626,
-            "fonte_sharp": true,
-            "lega": "soccer_italy_serie_a"
-        },
-        {
-            "id_partita": "e00b62b544ba4129ded230c9b0070d16",
-            "data": "20/12 15:00",
-            "match": "Torino - Cagliari",
-            "consiglio_algoritmo": "Vittoria Torino",
-            "probabilita_reale": 46.58,
-            "quota_equa": 2.147,
-            "prob_casa": 0.4658,
-            "prob_trasferta": 0.2362,
-            "fonte_sharp": true,
-            "lega": "soccer_italy_serie_a"
-        }
-    ]
+    "ultimo_aggiornamento": "21/12/2026 10:26",
+    "analisi": []
 }
