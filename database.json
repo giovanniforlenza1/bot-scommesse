@@ -7190,7 +7190,7 @@
             "importo": 7.0,
             "quota_totale": 2.35,
             "ritorno_potenziale": 16.45,
-            "stato_schedina": "in attesa",
+            "stato_schedina": "persa",
             "telegram_inviato": true,
             "partite": [
                 {
@@ -7212,8 +7212,8 @@
                     "pronostico": "Under 3.5 Gol",
                     "quota": 1.77,
                     "lega": "soccer_italy_serie_a",
-                    "stato": "in attesa",
-                    "risultato_reale": ""
+                    "stato": "persa",
+                    "risultato_reale": "2-2"
                 }
             ]
         },
