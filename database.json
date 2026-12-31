@@ -7261,6 +7261,28 @@
                     "risultato_reale": "1-0"
                 }
             ]
+        },
+        {
+            "id": "3cd7bd30",
+            "modello": "beta",
+            "data_creazione": "31/12/2026",
+            "importo": 5.3,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 8.37,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "c56867f3f674ea9250a42bfb53903091",
+                    "data": "02/01 20:45",
+                    "squadra_casa": "Monza",
+                    "squadra_trasferta": "Milan",
+                    "pronostico": "Under 10.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }

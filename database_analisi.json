@@ -1,4 +1,41 @@
 {
-    "ultimo_aggiornamento": "30/12/2026 10:43",
-    "analisi": []
+    "ultimo_aggiornamento": "31/12/2026 10:44",
+    "analisi": [
+        {
+            "id_partita": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+            "data": "02/01 15:00",
+            "match": "Fiorentina - Lazio",
+            "consiglio_algoritmo": "Vittoria Lazio",
+            "probabilita_reale": 48.23,
+            "quota_equa": 2.073,
+            "prob_casa": 0.2753,
+            "prob_trasferta": 0.4823,
+            "fonte_sharp": true,
+            "lega": "soccer_italy_serie_a"
+        },
+        {
+            "id_partita": "548e3a827dcbe0ca258fc8b87c6cf651",
+            "data": "02/01 18:00",
+            "match": "Roma - Frosinone",
+            "consiglio_algoritmo": "Vittoria Roma",
+            "probabilita_reale": 67.41,
+            "quota_equa": 1.483,
+            "prob_casa": 0.6741,
+            "prob_trasferta": 0.161,
+            "fonte_sharp": true,
+            "lega": "soccer_italy_serie_a"
+        },
+        {
+            "id_partita": "c56867f3f674ea9250a42bfb53903091",
+            "data": "02/01 20:45",
+            "match": "Monza - Milan",
+            "consiglio_algoritmo": "Vittoria Milan",
+            "probabilita_reale": 54.77,
+            "quota_equa": 1.826,
+            "prob_casa": 0.2023,
+            "prob_trasferta": 0.5477,
+            "fonte_sharp": true,
+            "lega": "soccer_italy_serie_a"
+        }
+    ]
 }
