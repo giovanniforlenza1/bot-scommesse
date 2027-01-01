@@ -7283,6 +7283,85 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "3a8af27b",
+            "modello": "omega",
+            "data_creazione": "01/01/2027",
+            "importo": 9.5,
+            "quota_totale": 2.07,
+            "ritorno_potenziale": 19.66,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+                    "data": "02/01 15:00",
+                    "squadra_casa": "Fiorentina",
+                    "squadra_trasferta": "Lazio",
+                    "pronostico": "Vittoria Lazio",
+                    "quota": 2.07,
+                    "bookmaker": "1xBet",
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "592ea3ea",
+            "modello": "alpha",
+            "data_creazione": "01/01/2027",
+            "importo": 6.9,
+            "quota_totale": 2.14,
+            "ritorno_potenziale": 14.77,
+            "stato_schedina": "in attesa",
+            "telegram_inviato": true,
+            "partite": [
+                {
+                    "id_partita": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+                    "data": "02/01 15:00",
+                    "squadra_casa": "Fiorentina",
+                    "squadra_trasferta": "Lazio",
+                    "pronostico": "Over 2.5 Gol",
+                    "quota": 1.66,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                },
+                {
+                    "id_partita": "e38c9cf0c412a729c225fa2b844f4ee4",
+                    "data": "03/01 15:00",
+                    "squadra_casa": "Como",
+                    "squadra_trasferta": "Lecce",
+                    "pronostico": "Vittoria Como",
+                    "quota": 1.29,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
+        },
+        {
+            "id": "bb152e58",
+            "modello": "beta",
+            "data_creazione": "01/01/2027",
+            "importo": 5.3,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 8.37,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "548e3a827dcbe0ca258fc8b87c6cf651",
+                    "data": "02/01 18:00",
+                    "squadra_casa": "Roma",
+                    "squadra_trasferta": "Frosinone",
+                    "pronostico": "Over 8.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }

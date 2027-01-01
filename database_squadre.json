@@ -1,45 +1,85 @@
 {
-    "ultimo_aggiornamento": "31/12/2026 10:44",
+    "ultimo_aggiornamento": "01/01/2027 11:03",
     "squadre": {
         "Cagliari": {
-            "prob_stimata": 35.0,
+            "prob_stimata": 35.4,
             "ultimo_match": "02/01 12:30"
         },
         "Genoa": {
-            "prob_stimata": 32.7,
+            "prob_stimata": 32.8,
             "ultimo_match": "02/01 12:30"
         },
         "Fiorentina": {
-            "prob_stimata": 27.5,
+            "prob_stimata": 26.5,
             "ultimo_match": "02/01 15:00"
         },
         "Lazio": {
-            "prob_stimata": 48.2,
+            "prob_stimata": 49.7,
             "ultimo_match": "02/01 15:00"
         },
         "Torino": {
-            "prob_stimata": 42.2,
+            "prob_stimata": 42.4,
             "ultimo_match": "02/01 15:00"
         },
         "Venezia": {
-            "prob_stimata": 28.3,
+            "prob_stimata": 28.0,
             "ultimo_match": "02/01 15:00"
         },
         "Roma": {
-            "prob_stimata": 67.4,
+            "prob_stimata": 66.0,
             "ultimo_match": "02/01 18:00"
         },
         "Frosinone": {
-            "prob_stimata": 16.1,
+            "prob_stimata": 17.0,
             "ultimo_match": "02/01 18:00"
         },
         "Monza": {
-            "prob_stimata": 20.2,
+            "prob_stimata": 22.0,
             "ultimo_match": "02/01 20:45"
         },
         "Milan": {
-            "prob_stimata": 54.8,
+            "prob_stimata": 53.0,
             "ultimo_match": "02/01 20:45"
+        },
+        "Inter": {
+            "prob_stimata": 80.3,
+            "ultimo_match": "03/01 12:30"
+        },
+        "Sassuolo": {
+            "prob_stimata": 8.1,
+            "ultimo_match": "03/01 12:30"
+        },
+        "Udinese": {
+            "prob_stimata": 27.4,
+            "ultimo_match": "03/01 15:00"
+        },
+        "Atalanta": {
+            "prob_stimata": 46.8,
+            "ultimo_match": "03/01 15:00"
+        },
+        "Como": {
+            "prob_stimata": 78.3,
+            "ultimo_match": "03/01 15:00"
+        },
+        "Lecce": {
+            "prob_stimata": 8.2,
+            "ultimo_match": "03/01 15:00"
+        },
+        "Parma": {
+            "prob_stimata": 12.3,
+            "ultimo_match": "03/01 18:00"
+        },
+        "Napoli": {
+            "prob_stimata": 68.9,
+            "ultimo_match": "03/01 18:00"
+        },
+        "Bologna": {
+            "prob_stimata": 23.4,
+            "ultimo_match": "03/01 20:45"
+        },
+        "Juventus": {
+            "prob_stimata": 48.7,
+            "ultimo_match": "03/01 20:45"
         }
     }
 }
