@@ -7362,6 +7362,28 @@
                     "risultato_reale": ""
                 }
             ]
+        },
+        {
+            "id": "bb7692b4",
+            "modello": "beta",
+            "data_creazione": "02/01/2027",
+            "importo": 5.3,
+            "quota_totale": 1.58,
+            "ritorno_potenziale": 8.37,
+            "stato_schedina": "in attesa",
+            "partite": [
+                {
+                    "id_partita": "4a44ba4af189b53114dec27d2732e98e",
+                    "data": "03/01 12:30",
+                    "squadra_casa": "Inter",
+                    "squadra_trasferta": "Sassuolo",
+                    "pronostico": "Over 8.5 Calci d'Angolo",
+                    "quota": 1.58,
+                    "lega": "soccer_italy_serie_a",
+                    "stato": "in attesa",
+                    "risultato_reale": ""
+                }
+            ]
         }
     ]
 }
